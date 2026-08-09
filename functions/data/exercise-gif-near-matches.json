@@ -1,0 +1,639 @@
+{
+  "source": "ExerciseDB V1 OSS",
+  "reviewedAt": "2026-07-30T00:00:00Z",
+  "reviewPolicy": "Each alias was reviewed for movement, equipment, and target-muscle compatibility. Variants that could teach a materially different movement were excluded.",
+  "matches": {
+    "buoc-len-buc-ta-don": {
+      "exerciseDbId": "aXtJhlg",
+      "reason": "Dumbbell step-up"
+    },
+    "buoc-tan-kieu-curtsy": {
+      "exerciseDbId": "gUjqdei",
+      "reason": "Bodyweight curtsey squat; same curtsy-lunge movement path"
+    },
+    "buoc-tan-di-bo-ta-don": {
+      "exerciseDbId": "RRWFUcw",
+      "reason": "Dumbbell lunge; closest weighted lunge animation"
+    },
+    "buoc-tan-ta-don": {
+      "exerciseDbId": "RRWFUcw",
+      "reason": "Dumbbell lunge"
+    },
+    "buoc-tan-ta-don-2": {
+      "exerciseDbId": "t8iSghb",
+      "reason": "Barbell lunge"
+    },
+    "cheo-day-khang-luc": {
+      "exerciseDbId": "Nu7jqFE",
+      "reason": "Resistance-band row"
+    },
+    "cheo-ta-don": {
+      "exerciseDbId": "eZyBC3j",
+      "reason": "Barbell bent-over row"
+    },
+    "cheo-ta-don-cam-nguoc": {
+      "exerciseDbId": "SzX3uzM",
+      "reason": "Barbell reverse-grip bent-over row"
+    },
+    "cheo-ta-don-hai-tay-cui-nguoi": {
+      "exerciseDbId": "BJ0Hz5L",
+      "reason": "Dumbbell bent-over row"
+    },
+    "cheo-ta-don-kieu-pendlay": {
+      "exerciseDbId": "r0z6xzQ",
+      "reason": "Barbell Pendlay row"
+    },
+    "cheo-ta-don-mot-tay": {
+      "exerciseDbId": "C0MA9bC",
+      "reason": "Dumbbell one-arm bent-over row"
+    },
+    "cheo-ta-don-nam-rong-cui-nguoi": {
+      "exerciseDbId": "BJ0Hz5L",
+      "reason": "Dumbbell bent-over row; closest safe grip-neutral variant"
+    },
+    "chong-day": {
+      "exerciseDbId": "I4hDWkc",
+      "reason": "Push-up"
+    },
+    "chong-day-chan-cao": {
+      "exerciseDbId": "i5cEhka",
+      "reason": "Decline push-up"
+    },
+    "chong-day-tay-rong": {
+      "exerciseDbId": "JmMVpR3",
+      "reason": "Wide-hand push-up"
+    },
+    "cuon-cap-dung": {
+      "exerciseDbId": "G08RZcQ",
+      "reason": "Standing cable curl"
+    },
+    "cuon-ta-don-dung": {
+      "exerciseDbId": "25GPyDY",
+      "reason": "Barbell curl"
+    },
+    "cuon-ta-don-dung-2": {
+      "exerciseDbId": "3s4NnTh",
+      "reason": "Dumbbell standing biceps curl"
+    },
+    "cuon-ta-don-ez": {
+      "exerciseDbId": "6TG6x2w",
+      "reason": "EZ-bar curl"
+    },
+    "cuon-ta-don-ghe-nghieng": {
+      "exerciseDbId": "ae9UoXQ",
+      "reason": "Dumbbell incline curl"
+    },
+    "cuon-ta-don-ghe-scott": {
+      "exerciseDbId": "7D5bgLT",
+      "reason": "Dumbbell seated preacher (Scott) curl"
+    },
+    "cuon-ta-don-kieu-bua": {
+      "exerciseDbId": "2NpxjC1",
+      "reason": "Standing dumbbell hammer curl"
+    },
+    "cuon-ta-don-luan-phien": {
+      "exerciseDbId": "BU15nH4",
+      "reason": "Standing alternating dumbbell biceps curl"
+    },
+    "cuon-ta-don-nam-nguoc": {
+      "exerciseDbId": "xNrS20v",
+      "reason": "Barbell reverse curl"
+    },
+    "cuon-ta-don-tap-trung": {
+      "exerciseDbId": "gvsWLQw",
+      "reason": "Dumbbell concentration curl"
+    },
+    "cuon-tay-bang-day-khang-luc": {
+      "exerciseDbId": "3omWx6P",
+      "reason": "Alternating resistance-band biceps curl"
+    },
+    "da-chan-sau-bang-day-khang-luc": {
+      "exerciseDbId": "wSScovH",
+      "reason": "Band bent-over hip extension; same glute-kickback movement"
+    },
+    "da-chan-sau-tren-may-cap": {
+      "exerciseDbId": "Kpajagk",
+      "reason": "Cable standing hip extension; same cable glute-kickback movement"
+    },
+    "dap-dui-tren-may-hip-abduction": {
+      "exerciseDbId": "CHpahtl",
+      "reason": "Lever seated hip abduction"
+    },
+    "day-dui-kieu-hack-squat": {
+      "exerciseDbId": "Qa55kX1",
+      "reason": "Sled hack squat"
+    },
+    "day-dui-tren-may-leg-press": {
+      "exerciseDbId": "10Z2DXU",
+      "reason": "45-degree sled leg press"
+    },
+    "day-nguc-bang-day-khang-luc": {
+      "exerciseDbId": "khlHMqs",
+      "reason": "Band bench press"
+    },
+    "day-nguc-ta-don-ghe-doc-xuong": {
+      "exerciseDbId": "DwhEmmE",
+      "reason": "Dumbbell decline bench press"
+    },
+    "day-nguc-ta-don-ghe-nghieng": {
+      "exerciseDbId": "3TZduzM",
+      "reason": "Barbell incline bench press"
+    },
+    "day-nguc-ta-don-ghe-nghieng-2": {
+      "exerciseDbId": "ns0SIbU",
+      "reason": "Dumbbell incline bench press"
+    },
+    "day-nguc-ta-don-nam-hep": {
+      "exerciseDbId": "J6Dx1Mu",
+      "reason": "Barbell close-grip bench press"
+    },
+    "day-nguc-ta-don-tren-ghe-phang": {
+      "exerciseDbId": "EIeI8Vf",
+      "reason": "Barbell bench press"
+    },
+    "day-nguc-ta-don-tren-ghe-phang-2": {
+      "exerciseDbId": "SpYC0Kp",
+      "reason": "Dumbbell bench press"
+    },
+    "day-nguc-tren-may": {
+      "exerciseDbId": "DOoWcnA",
+      "reason": "Lever chest press"
+    },
+    "day-ta-don-ez-nam-skull-crusher": {
+      "exerciseDbId": "6CKUx7o",
+      "reason": "EZ-bar lying triceps extension"
+    },
+    "day-ta-sau-dau-ta-don-hai-tay": {
+      "exerciseDbId": "kont8Ut",
+      "reason": "Two-hand overhead dumbbell triceps extension"
+    },
+    "day-ta-sau-dau-ta-don-mot-tay": {
+      "exerciseDbId": "nAuHPcD",
+      "reason": "Dumbbell one-arm triceps extension"
+    },
+    "day-vai-arnold-press": {
+      "exerciseDbId": "Xy4jlWA",
+      "reason": "Seated dumbbell Arnold press"
+    },
+    "day-vai-bang-day-khang-luc": {
+      "exerciseDbId": "peAeMR3",
+      "reason": "Band shoulder press"
+    },
+    "day-vai-ta-don-dung": {
+      "exerciseDbId": "Kyd9Rz5",
+      "reason": "Barbell standing military press"
+    },
+    "day-vai-ta-don-dung-2": {
+      "exerciseDbId": "A6wtbuL",
+      "reason": "Dumbbell standing overhead press"
+    },
+    "day-vai-ta-don-ngoi": {
+      "exerciseDbId": "znQUdHY",
+      "reason": "Dumbbell seated shoulder press"
+    },
+    "day-vai-ta-don-ngoi-2": {
+      "exerciseDbId": "kTbSH9h",
+      "reason": "Barbell seated overhead press"
+    },
+    "deadlift-chan-thang-ta-don": {
+      "exerciseDbId": "5eLRITT",
+      "reason": "Dumbbell stiff-leg deadlift"
+    },
+    "deadlift-chan-thang-ta-don-2": {
+      "exerciseDbId": "hrVQWvE",
+      "reason": "Barbell straight-leg deadlift"
+    },
+    "duoi-chan-tren-may-leg-extension": {
+      "exerciseDbId": "my33uHU",
+      "reason": "Lever leg extension"
+    },
+    "duoi-tay-sau-bang-cap": {
+      "exerciseDbId": "3ZflifB",
+      "reason": "Cable pushdown"
+    },
+    "duoi-tay-sau-bang-cap-day-thung": {
+      "exerciseDbId": "dU605di",
+      "reason": "Cable pushdown with rope attachment"
+    },
+    "duoi-tay-sau-cap-nam-nguoc": {
+      "exerciseDbId": "VjYliFZ",
+      "reason": "Cable reverse-grip triceps pushdown"
+    },
+    "duoi-tay-sau-cap-mot-tay": {
+      "exerciseDbId": "sYCcnon",
+      "reason": "Cable standing one-arm triceps extension"
+    },
+    "duoi-tay-sau-ta-don-cui-nguoi": {
+      "exerciseDbId": "4ievMJ9",
+      "reason": "Dumbbell bent-over triceps extension"
+    },
+    "ep-nguc-ta-don": {
+      "exerciseDbId": "yz9nUhF",
+      "reason": "Dumbbell fly"
+    },
+    "ep-nguc-ta-don-ghe-nghieng": {
+      "exerciseDbId": "ESOd5Pl",
+      "reason": "Dumbbell incline fly"
+    },
+    "ep-nguc-tren-may-pec-deck": {
+      "exerciseDbId": "v3xmPAR",
+      "reason": "Lever seated fly"
+    },
+    "gap-bung-bang-cap-cable-crunch": {
+      "exerciseDbId": "WW95auq",
+      "reason": "Cable kneeling crunch"
+    },
+    "gap-bung-co-ta": {
+      "exerciseDbId": "s8nrDXF",
+      "reason": "Weighted crunch"
+    },
+    "gap-bung-crunch": {
+      "exerciseDbId": "TFqbd8t",
+      "reason": "Floor crunch"
+    },
+    "gap-bung-dung-bang-day-khang-luc": {
+      "exerciseDbId": "Kzg30R7",
+      "reason": "Band standing crunch"
+    },
+    "gap-goi-tren-may-nam": {
+      "exerciseDbId": "17lJ1kr",
+      "reason": "Lever lying leg curl"
+    },
+    "gap-goi-tren-may-ngoi": {
+      "exerciseDbId": "Zg3XY7P",
+      "reason": "Lever seated leg curl"
+    },
+    "good-morning-ta-don": {
+      "exerciseDbId": "XlZ4lAC",
+      "reason": "Barbell good morning"
+    },
+    "keo-cap-lung-xo-nam-hep": {
+      "exerciseDbId": "LEprlgG",
+      "reason": "Cable lat pulldown; closest available cable pattern"
+    },
+    "keo-cap-lung-xo-nam-rong": {
+      "exerciseDbId": "LEprlgG",
+      "reason": "Cable lat pulldown; closest available cable pattern"
+    },
+    "keo-cap-mot-tay": {
+      "exerciseDbId": "EIsE3u8",
+      "reason": "Cable one-arm bent-over row"
+    },
+    "keo-cap-ngoi": {
+      "exerciseDbId": "fUBheHs",
+      "reason": "Cable seated row"
+    },
+    "keo-ta-day-thung-giua-hai-chan-cable-pull-through": {
+      "exerciseDbId": "OM46QHm",
+      "reason": "Cable pull-through with rope"
+    },
+    "keo-ta-don-thang-dung": {
+      "exerciseDbId": "UDlhcO8",
+      "reason": "Barbell upright row"
+    },
+    "keo-ta-don-thang-dung-2": {
+      "exerciseDbId": "ainizkb",
+      "reason": "Dumbbell upright row"
+    },
+    "keo-xa-don-nam-nguoc": {
+      "exerciseDbId": "YAk5dIw",
+      "reason": "Reverse-grip pull-up"
+    },
+    "keo-xa-don-nam-rong": {
+      "exerciseDbId": "Qqi7bko",
+      "reason": "Wide-grip pull-up"
+    },
+    "keo-xa-don-ho-tro-day-khang-luc": {
+      "exerciseDbId": "r1XNRYB",
+      "reason": "Band-assisted pull-up"
+    },
+    "keo-xa-nam-nguoc-hep-tay": {
+      "exerciseDbId": "YAk5dIw",
+      "reason": "Reverse-grip pull-up; closest underhand pattern"
+    },
+    "nang-chan-nam-lying-leg-raise": {
+      "exerciseDbId": "9IxJdtC",
+      "reason": "Lying leg-hip raise"
+    },
+    "nang-goi-treo-xa-hanging-knee-raise": {
+      "exerciseDbId": "03lzqwk",
+      "reason": "Assisted hanging knee raise; same movement path"
+    },
+    "nang-hong-khong-ta-glute-bridge": {
+      "exerciseDbId": "u0cNiij",
+      "reason": "Low glute bridge on floor"
+    },
+    "nang-hong-mot-chan": {
+      "exerciseDbId": "rmEukuS",
+      "reason": "Single-leg bodyweight bridge"
+    },
+    "nang-hong-ta-don-hip-thrust": {
+      "exerciseDbId": "qg2PGl6",
+      "reason": "Barbell hip thrust with upper back supported on bench"
+    },
+    "nang-ta-don-chu-l-xoay-vai": {
+      "exerciseDbId": "x306lCW",
+      "reason": "Dumbbell upright shoulder external rotation"
+    },
+    "nang-ta-don-kieu-deadlift": {
+      "exerciseDbId": "ila4NZS",
+      "reason": "Barbell deadlift"
+    },
+    "nang-ta-don-kieu-deadlift-2": {
+      "exerciseDbId": "nUwVh7b",
+      "reason": "Dumbbell deadlift"
+    },
+    "nang-ta-don-kieu-sumo-deadlift": {
+      "exerciseDbId": "KgI0tqW",
+      "reason": "Barbell sumo deadlift"
+    },
+    "nang-ta-don-sang-ngang": {
+      "exerciseDbId": "DsgkuIt",
+      "reason": "Dumbbell lateral raise"
+    },
+    "nang-ta-don-gap-nguoi-sau-vai": {
+      "exerciseDbId": "mu5Guxt",
+      "reason": "Bent-over dumbbell rear-delt raise"
+    },
+    "nang-ta-don-sang-ngang-nghieng-nguoi": {
+      "exerciseDbId": "Yg7MJAT",
+      "reason": "One-arm dumbbell lateral raise with support"
+    },
+    "nang-ta-don-sang-ngang-ngoi": {
+      "exerciseDbId": "hxyTtWj",
+      "reason": "Dumbbell seated lateral raise"
+    },
+    "nang-ta-don-sang-ngang-tua-ghe-nghieng": {
+      "exerciseDbId": "aTNKZiC",
+      "reason": "Dumbbell incline one-arm lateral raise"
+    },
+    "nang-ta-don-sau-vai-mot-tay-tua-ghe": {
+      "exerciseDbId": "mu5Guxt",
+      "reason": "Dumbbell rear-delt raise"
+    },
+    "nang-ta-don-truoc-mat": {
+      "exerciseDbId": "3eGE2JC",
+      "reason": "Dumbbell front raise"
+    },
+    "nang-ta-don-truoc-mat-luan-phien": {
+      "exerciseDbId": "gH5fRsC",
+      "reason": "Dumbbell alternating front raise"
+    },
+    "nang-ta-sang-ngang-tren-may-cap": {
+      "exerciseDbId": "goJ6ezq",
+      "reason": "Cable lateral raise"
+    },
+    "nang-ta-sau-vai-tren-ghe-nghieng-up-mat": {
+      "exerciseDbId": "vYk8lqw",
+      "reason": "Dumbbell incline rear lateral raise"
+    },
+    "nang-ta-truoc-bang-day-khang-luc": {
+      "exerciseDbId": "TFA88iB",
+      "reason": "Band front raise"
+    },
+    "nhay-day": {
+      "exerciseDbId": "e1e76I2",
+      "reason": "Jump rope"
+    },
+    "nhon-got-dung-ta-don": {
+      "exerciseDbId": "dPmaUaU",
+      "reason": "Dumbbell standing calf raise"
+    },
+    "nhon-got-dung-tren-may": {
+      "exerciseDbId": "ykUOVze",
+      "reason": "Lever standing calf raise"
+    },
+    "nhon-got-bang-day-khang-luc": {
+      "exerciseDbId": "jl6uxZV",
+      "reason": "Two-leg resistance-band calf raise"
+    },
+    "nhon-got-khong-ta": {
+      "exerciseDbId": "bJYHBIN",
+      "reason": "Bodyweight standing calf raise"
+    },
+    "nhon-got-mot-chan": {
+      "exerciseDbId": "0jp9Rlz",
+      "reason": "One-leg floor calf raise"
+    },
+    "nhon-got-ngoi-tren-may": {
+      "exerciseDbId": "bOOdeyc",
+      "reason": "Lever seated calf raise"
+    },
+    "nhon-got-ta-don": {
+      "exerciseDbId": "8ozhUIZ",
+      "reason": "Barbell standing calf raise"
+    },
+    "nhon-got-tren-may-day-dui": {
+      "exerciseDbId": "ykHcWme",
+      "reason": "Sled calf press on leg-press machine"
+    },
+    "nhung-nguoi-tren-ghe-bench-dip": {
+      "exerciseDbId": "RrLske5",
+      "reason": "Bench dip with knees bent"
+    },
+    "plank-cham-vai-shoulder-tap-plank": {
+      "exerciseDbId": "yRpV5TC",
+      "reason": "Shoulder tap"
+    },
+    "romanian-deadlift-mot-chan-ta-don": {
+      "exerciseDbId": "gKozT8X",
+      "reason": "Dumbbell single-leg deadlift"
+    },
+    "romanian-deadlift-ta-don": {
+      "exerciseDbId": "wQ2c4XD",
+      "reason": "Barbell Romanian deadlift"
+    },
+    "romanian-deadlift-ta-don-2": {
+      "exerciseDbId": "rR0LJzx",
+      "reason": "Dumbbell Romanian deadlift"
+    },
+    "squat-bang-day-khang-luc": {
+      "exerciseDbId": "TUZLh71",
+      "reason": "Band squat"
+    },
+    "squat-bulgarian-mot-chan": {
+      "exerciseDbId": "qx4fgX7",
+      "reason": "Dumbbell single-leg split squat; closest Bulgarian pattern"
+    },
+    "squat-chan-rong-sumo-squat": {
+      "exerciseDbId": "dzz6BiV",
+      "reason": "Smith sumo squat; closest supported sumo pattern"
+    },
+    "squat-nhay": {
+      "exerciseDbId": "LIlE5Tn",
+      "reason": "Jump squat"
+    },
+    "squat-ta-don-goblet-squat": {
+      "exerciseDbId": "yn8yg1r",
+      "reason": "Dumbbell goblet squat"
+    },
+    "squat-ta-don-sau-gay": {
+      "exerciseDbId": "qXTaZnJ",
+      "reason": "Barbell full squat"
+    },
+    "squat-ta-don-truoc": {
+      "exerciseDbId": "zG0zs85",
+      "reason": "Barbell front squat"
+    },
+    "xoay-vai-ngoai-voi-day-khang-luc": {
+      "exerciseDbId": "FWdVhcW",
+      "reason": "Cable external shoulder rotation; closest resistance pattern"
+    },
+    "fedb_Adductor_Groin": {
+      "exerciseDbId": "hC6oYY5",
+      "reason": "Assisted side-lying adductor stretch"
+    },
+    "fedb_Alternate_Hammer_Curl": {
+      "exerciseDbId": "6em2Dxj",
+      "reason": "Dumbbell alternate seated hammer curl"
+    },
+    "fedb_Barbell_Bench_Press_-_Medium_Grip": {
+      "exerciseDbId": "EIeI8Vf",
+      "reason": "Barbell bench press"
+    },
+    "fedb_Barbell_Squat": {
+      "exerciseDbId": "qXTaZnJ",
+      "reason": "Barbell full squat"
+    },
+    "fedb_Bicycling_Stationary": {
+      "exerciseDbId": "H1PESYI",
+      "reason": "Stationary bike run"
+    },
+    "fedb_Bodyweight_Walking_Lunge": {
+      "exerciseDbId": "IZVHb27",
+      "reason": "Walking lunge"
+    },
+    "fedb_Butt_Lift_Bridge": {
+      "exerciseDbId": "u0cNiij",
+      "reason": "Low glute bridge on floor"
+    },
+    "fedb_Cable_Crossover": {
+      "exerciseDbId": "0CXGHya",
+      "reason": "Cable cross-over variation"
+    },
+    "fedb_Cable_Crunch": {
+      "exerciseDbId": "WW95auq",
+      "reason": "Cable kneeling crunch"
+    },
+    "fedb_Concentration_Curls": {
+      "exerciseDbId": "gvsWLQw",
+      "reason": "Dumbbell concentration curl"
+    },
+    "fedb_Crunches": {
+      "exerciseDbId": "TFqbd8t",
+      "reason": "Floor crunch"
+    },
+    "fedb_Dips_-_Triceps_Version": {
+      "exerciseDbId": "X6C6i5Y",
+      "reason": "Triceps dip"
+    },
+    "fedb_Dumbbell_Flyes": {
+      "exerciseDbId": "yz9nUhF",
+      "reason": "Dumbbell fly"
+    },
+    "fedb_Elliptical_Trainer": {
+      "exerciseDbId": "rjtuP6X",
+      "reason": "Elliptical cross-trainer walk"
+    },
+    "fedb_Goblet_Squat": {
+      "exerciseDbId": "ZA8b5hc",
+      "reason": "Kettlebell goblet squat"
+    },
+    "fedb_Incline_Dumbbell_Press": {
+      "exerciseDbId": "ns0SIbU",
+      "reason": "Dumbbell incline bench press"
+    },
+    "fedb_Leg_Extensions": {
+      "exerciseDbId": "my33uHU",
+      "reason": "Lever leg extension"
+    },
+    "fedb_Leg_Press": {
+      "exerciseDbId": "10Z2DXU",
+      "reason": "45-degree sled leg press"
+    },
+    "fedb_Lying_Leg_Curls": {
+      "exerciseDbId": "17lJ1kr",
+      "reason": "Lever lying leg curl"
+    },
+    "fedb_Lying_Triceps_Press": {
+      "exerciseDbId": "6CKUx7o",
+      "reason": "EZ-bar lying triceps extension"
+    },
+    "fedb_One-Arm_Dumbbell_Row": {
+      "exerciseDbId": "C0MA9bC",
+      "reason": "Dumbbell one-arm bent-over row"
+    },
+    "fedb_One-Arm_Kettlebell_Swings": {
+      "exerciseDbId": "UHJlbu3",
+      "reason": "Kettlebell swing; closest available swing pattern"
+    },
+    "fedb_Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench": {
+      "exerciseDbId": "D1xYJAU",
+      "reason": "Dumbbell over-bench wrist curl"
+    },
+    "fedb_Preacher_Curl": {
+      "exerciseDbId": "qOgPVf6",
+      "reason": "Barbell preacher curl"
+    },
+    "fedb_Romanian_Deadlift": {
+      "exerciseDbId": "wQ2c4XD",
+      "reason": "Barbell Romanian deadlift"
+    },
+    "fedb_Rope_Jumping": {
+      "exerciseDbId": "e1e76I2",
+      "reason": "Jump rope"
+    },
+    "fedb_Seated_Calf_Raise": {
+      "exerciseDbId": "bOOdeyc",
+      "reason": "Lever seated calf raise"
+    },
+    "fedb_Seated_Dumbbell_Press": {
+      "exerciseDbId": "znQUdHY",
+      "reason": "Dumbbell seated shoulder press"
+    },
+    "fedb_Side_Lateral_Raise": {
+      "exerciseDbId": "DsgkuIt",
+      "reason": "Dumbbell lateral raise"
+    },
+    "fedb_Stairmaster": {
+      "exerciseDbId": "j9Q5crt",
+      "reason": "Walking on stepmill"
+    },
+    "fedb_Standing_Calf_Raises": {
+      "exerciseDbId": "ykUOVze",
+      "reason": "Lever standing calf raise"
+    },
+    "fedb_Standing_Military_Press": {
+      "exerciseDbId": "Kyd9Rz5",
+      "reason": "Barbell standing military press"
+    },
+    "fedb_Stiff-Legged_Barbell_Deadlift": {
+      "exerciseDbId": "hrVQWvE",
+      "reason": "Barbell straight-leg deadlift"
+    },
+    "fedb_Thigh_Abductor": {
+      "exerciseDbId": "CHpahtl",
+      "reason": "Lever seated hip abduction"
+    },
+    "fedb_Thigh_Adductor": {
+      "exerciseDbId": "oHsrypV",
+      "reason": "Lever seated hip adduction"
+    },
+    "fedb_Tricep_Dumbbell_Kickback": {
+      "exerciseDbId": "W6PxUkg",
+      "reason": "Dumbbell kickback"
+    },
+    "fedb_Triceps_Pushdown": {
+      "exerciseDbId": "3ZflifB",
+      "reason": "Cable pushdown"
+    },
+    "fedb_Wide-Grip_Lat_Pulldown": {
+      "exerciseDbId": "LEprlgG",
+      "reason": "Cable lat pulldown; closest available grip-neutral variant"
+    },
+    "fedb_Worlds_Greatest_Stretch": {
+      "exerciseDbId": "DFGXwZr",
+      "reason": "World greatest stretch"
+    }
+  }
+}

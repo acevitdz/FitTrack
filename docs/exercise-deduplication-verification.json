@@ -1,0 +1,2190 @@
+{
+  "generatedAt": "2026-07-31T03:21:44.531Z",
+  "project": "fittrack-cse441-6c062",
+  "policy": {
+    "language": "vi",
+    "duplicateKey": "imageSourceExerciseId",
+    "keepReferencedCanonicalWhenAvailable": true,
+    "hideDuplicatesWithoutDeactivating": true
+  },
+  "summary": {
+    "firestoreExerciseCount": 233,
+    "programVersionCount": 5,
+    "referencedExerciseIdCount": 17,
+    "duplicateGroupCount": 46,
+    "duplicateRecordCount": 95,
+    "canonicalRecordCount": 46,
+    "hiddenDuplicateCount": 49,
+    "groupsWithVietnamese": 46,
+    "groupsTranslated": 0,
+    "groupsLocalized": 2,
+    "groupsWithoutVietnamese": 0,
+    "hiddenReferencedExerciseCount": 0,
+    "selectedForUpdate": 0,
+    "committed": false,
+    "verified": 0
+  },
+  "groups": [
+    {
+      "sourceExerciseId": "RRWFUcw",
+      "canonicalId": "buoc-tan-ta-don",
+      "canonicalName": "Bước tấn tạ đơn",
+      "existingVietnameseCandidates": 3,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "buoc-tan-di-bo-ta-don",
+          "name": "Bước tấn đi bộ tạ đơn",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "buoc-tan-ta-don",
+          "name": "Bước tấn tạ đơn",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Dumbbell_Lunges",
+          "name": "Chùng chân với tạ đơn",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "eZyBC3j",
+      "canonicalId": "cheo-ta-don",
+      "canonicalName": "Chèo tạ đòn",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "cheo-ta-don",
+          "name": "Chèo tạ đòn",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Bent_Over_Barbell_Row",
+          "name": "Kéo đòn tạ cúi người",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "BJ0Hz5L",
+      "canonicalId": "cheo-ta-don-hai-tay-cui-nguoi",
+      "canonicalName": "Chèo tạ đơn hai tay cúi người",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "cheo-ta-don-hai-tay-cui-nguoi",
+          "name": "Chèo tạ đơn hai tay cúi người",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "cheo-ta-don-nam-rong-cui-nguoi",
+          "name": "Chèo tạ đơn nắm rộng cúi người",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "C0MA9bC",
+      "canonicalId": "cheo-ta-don-mot-tay",
+      "canonicalName": "Chèo tạ đơn một tay",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "cheo-ta-don-mot-tay",
+          "name": "Chèo tạ đơn một tay",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_One-Arm_Dumbbell_Row",
+          "name": "Kéo tạ đơn một tay",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "I4hDWkc",
+      "canonicalId": "fedb_Pushups",
+      "canonicalName": "Chống đẩy",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "chong-day",
+          "name": "Chống đẩy",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Pushups",
+          "name": "Chống đẩy",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 18,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "25GPyDY",
+      "canonicalId": "cuon-ta-don-dung",
+      "canonicalName": "Cuốn tạ đòn đứng",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "cuon-ta-don-dung",
+          "name": "Cuốn tạ đòn đứng",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Barbell_Curl",
+          "name": "Cuốn tay trước với đòn tạ",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "ae9UoXQ",
+      "canonicalId": "cuon-ta-don-ghe-nghieng",
+      "canonicalName": "Cuốn tạ đơn ghế nghiêng",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "cuon-ta-don-ghe-nghieng",
+          "name": "Cuốn tạ đơn ghế nghiêng",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Incline_Dumbbell_Curl",
+          "name": "Cuốn tạ đơn ghế dốc",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "gvsWLQw",
+      "canonicalId": "cuon-ta-don-tap-trung",
+      "canonicalName": "Cuốn tạ đơn tập trung",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "cuon-ta-don-tap-trung",
+          "name": "Cuốn tạ đơn tập trung",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Concentration_Curls",
+          "name": "Cuốn tay trước tập trung",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "CHpahtl",
+      "canonicalId": "dap-dui-tren-may-hip-abduction",
+      "canonicalName": "Đạp đùi trên máy (Hip Abduction)",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "dap-dui-tren-may-hip-abduction",
+          "name": "Đạp đùi trên máy (Hip Abduction)",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Thigh_Abductor",
+          "name": "Dạng hông trên máy",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "10Z2DXU",
+      "canonicalId": "fedb_Leg_Press",
+      "canonicalName": "Đạp chân trên máy",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "day-dui-tren-may-leg-press",
+          "name": "Đẩy đùi trên máy (Leg Press)",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Leg_Press",
+          "name": "Đạp chân trên máy",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 12,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "ns0SIbU",
+      "canonicalId": "day-nguc-ta-don-ghe-nghieng-2",
+      "canonicalName": "Đẩy ngực tạ đơn ghế nghiêng",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "day-nguc-ta-don-ghe-nghieng-2",
+          "name": "Đẩy ngực tạ đơn ghế nghiêng",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Incline_Dumbbell_Press",
+          "name": "Đẩy ngực dốc với tạ đơn",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "J6Dx1Mu",
+      "canonicalId": "day-nguc-ta-don-nam-hep",
+      "canonicalName": "Đẩy ngực tạ đòn nắm hẹp",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "day-nguc-ta-don-nam-hep",
+          "name": "Đẩy ngực tạ đòn nắm hẹp",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Close-Grip_Barbell_Bench_Press",
+          "name": "Đẩy ngực đòn tạ tay hẹp",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "EIeI8Vf",
+      "canonicalId": "day-nguc-ta-don-tren-ghe-phang",
+      "canonicalName": "Đẩy ngực tạ đòn trên ghế phẳng",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "day-nguc-ta-don-tren-ghe-phang",
+          "name": "Đẩy ngực tạ đòn trên ghế phẳng",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Barbell_Bench_Press_-_Medium_Grip",
+          "name": "Đẩy ngực đòn tạ tay vừa",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "SpYC0Kp",
+      "canonicalId": "fedb_Dumbbell_Bench_Press",
+      "canonicalName": "Đẩy ngực với tạ đơn",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "day-nguc-ta-don-tren-ghe-phang-2",
+          "name": "Đẩy ngực tạ đơn trên ghế phẳng",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Dumbbell_Bench_Press",
+          "name": "Đẩy ngực với tạ đơn",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 12,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "6CKUx7o",
+      "canonicalId": "day-ta-don-ez-nam-skull-crusher",
+      "canonicalName": "Đẩy tạ đòn EZ nằm (Skull Crusher)",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "day-ta-don-ez-nam-skull-crusher",
+          "name": "Đẩy tạ đòn EZ nằm (Skull Crusher)",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Lying_Triceps_Press",
+          "name": "Nằm duỗi tay sau với đòn tạ",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "Xy4jlWA",
+      "canonicalId": "day-vai-arnold-press",
+      "canonicalName": "Đẩy vai Arnold Press",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "day-vai-arnold-press",
+          "name": "Đẩy vai Arnold Press",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Arnold_Dumbbell_Press",
+          "name": "Đẩy vai Arnold",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "Kyd9Rz5",
+      "canonicalId": "day-vai-ta-don-dung",
+      "canonicalName": "Đẩy vai tạ đòn đứng",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "day-vai-ta-don-dung",
+          "name": "Đẩy vai tạ đòn đứng",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Standing_Military_Press",
+          "name": "Đứng đẩy vai quân đội",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "znQUdHY",
+      "canonicalId": "fedb_Seated_Dumbbell_Press",
+      "canonicalName": "Ngồi đẩy vai tạ đơn",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "day-vai-ta-don-ngoi",
+          "name": "Đẩy vai tạ đơn ngồi",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Seated_Dumbbell_Press",
+          "name": "Ngồi đẩy vai tạ đơn",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 12,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "hrVQWvE",
+      "canonicalId": "deadlift-chan-thang-ta-don-2",
+      "canonicalName": "Deadlift chân thẳng tạ đòn",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "deadlift-chan-thang-ta-don-2",
+          "name": "Deadlift chân thẳng tạ đòn",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Stiff-Legged_Barbell_Deadlift",
+          "name": "Deadlift chân gần thẳng",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "gKozT8X",
+      "canonicalId": "romanian-deadlift-mot-chan-ta-don",
+      "canonicalName": "Romanian Deadlift một chân tạ đơn",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "deadlift-mot-chan-khong-ta",
+          "name": "Romanian Deadlift một chân với tạ đơn",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 9
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "romanian-deadlift-mot-chan-ta-don",
+          "name": "Romanian Deadlift một chân tạ đơn",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "my33uHU",
+      "canonicalId": "duoi-chan-tren-may-leg-extension",
+      "canonicalName": "Duỗi chân trên máy (Leg Extension)",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "duoi-chan-tren-may-leg-extension",
+          "name": "Duỗi chân trên máy (Leg Extension)",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Leg_Extensions",
+          "name": "Duỗi chân trên máy",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "3ZflifB",
+      "canonicalId": "fedb_Triceps_Pushdown",
+      "canonicalName": "Kéo cáp tay sau",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "duoi-tay-sau-bang-cap",
+          "name": "Duỗi tay sau bằng cáp",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Triceps_Pushdown",
+          "name": "Kéo cáp tay sau",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 9,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "yz9nUhF",
+      "canonicalId": "ep-nguc-ta-don",
+      "canonicalName": "Ép ngực tạ đơn",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "ep-nguc-ta-don",
+          "name": "Ép ngực tạ đơn",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Dumbbell_Flyes",
+          "name": "Dang ngực với tạ đơn",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "qKBpF7I",
+      "canonicalId": "nang-hong-ta-don",
+      "canonicalName": "Glute Bridge với đòn tạ",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 9
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Barbell_Glute_Bridge",
+          "name": "Nâng hông với đòn tạ",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "nang-hong-ta-don",
+          "name": "Glute Bridge với đòn tạ",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 9
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "qXTaZnJ",
+      "canonicalId": "squat-ta-don-sau-gay",
+      "canonicalName": "Squat tạ đòn sau gáy",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Barbell_Squat",
+          "name": "Squat với đòn tạ",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "squat-ta-don-sau-gay",
+          "name": "Squat tạ đòn sau gáy",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "u0cNiij",
+      "canonicalId": "fedb_Butt_Lift_Bridge",
+      "canonicalName": "Nâng hông cầu mông",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Butt_Lift_Bridge",
+          "name": "Nâng hông cầu mông",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 75,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "nang-hong-khong-ta-glute-bridge",
+          "name": "Nâng hông không tạ (Glute Bridge)",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "WW95auq",
+      "canonicalId": "gap-bung-bang-cap-cable-crunch",
+      "canonicalName": "Gập bụng bằng cáp (Cable Crunch)",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Cable_Crunch",
+          "name": "Gập bụng với cáp",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "gap-bung-bang-cap-cable-crunch",
+          "name": "Gập bụng bằng cáp (Cable Crunch)",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "TFqbd8t",
+      "canonicalId": "fedb_Crunches",
+      "canonicalName": "Gập bụng cơ bản",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Crunches",
+          "name": "Gập bụng cơ bản",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 6,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "gap-bung-crunch",
+          "name": "Gập bụng (Crunch)",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "zG0zs85",
+      "canonicalId": "squat-ta-don-truoc",
+      "canonicalName": "Squat tạ đòn trước",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Front_Barbell_Squat",
+          "name": "Front squat với đòn tạ",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "squat-ta-don-truoc",
+          "name": "Squat tạ đòn trước",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "3eGE2JC",
+      "canonicalId": "nang-ta-don-truoc-mat",
+      "canonicalName": "Nâng tạ đơn trước mặt",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Front_Dumbbell_Raise",
+          "name": "Nâng tạ đơn phía trước",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "nang-ta-don-truoc-mat",
+          "name": "Nâng tạ đơn trước mặt",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "I3tsCnC",
+      "canonicalId": "nang-chan-treo-xa-hanging-leg-raise",
+      "canonicalName": "Nâng chân treo xà (Hanging Leg Raise)",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Hanging_Leg_Raise",
+          "name": "Nâng chân treo xà",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "nang-chan-treo-xa-hanging-leg-raise",
+          "name": "Nâng chân treo xà (Hanging Leg Raise)",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "17lJ1kr",
+      "canonicalId": "gap-goi-tren-may-nam",
+      "canonicalName": "Gập gối trên máy nằm",
+      "existingVietnameseCandidates": 3,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Lying_Leg_Curls",
+          "name": "Nằm gập chân trên máy",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "gap-goi-bang-day-khang-luc",
+          "name": "Gập gối nằm trên máy",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 9
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "gap-goi-tren-may-nam",
+          "name": "Gập gối trên máy nằm",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "RJgzwny",
+      "canonicalId": "fedb_Mountain_Climbers",
+      "canonicalName": "Leo núi tại chỗ",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Mountain_Climbers",
+          "name": "Leo núi tại chỗ",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 15,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "plank-leo-nui-mountain-climber",
+          "name": "Plank leo núi (Mountain Climber)",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "wQ2c4XD",
+      "canonicalId": "fedb_Romanian_Deadlift",
+      "canonicalName": "Deadlift Romania với tạ đòn",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": true,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Romanian_Deadlift",
+          "name": "Deadlift Romania với tạ đòn",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 12,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "romanian-deadlift-ta-don",
+          "name": "Romanian Deadlift tạ đòn",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "e1e76I2",
+      "canonicalId": "nhay-day",
+      "canonicalName": "Nhảy dây",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Rope_Jumping",
+          "name": "Nhảy dây",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "nhay-day",
+          "name": "Nhảy dây",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "XVDdcoj",
+      "canonicalId": "xoay-nguoi-nga-russian-twist",
+      "canonicalName": "Xoay người Nga (Russian Twist)",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Russian_Twist",
+          "name": "Xoay bụng kiểu Nga",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "xoay-nguoi-nga-russian-twist",
+          "name": "Xoay người Nga (Russian Twist)",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "fUBheHs",
+      "canonicalId": "fedb_Seated_Cable_Rows",
+      "canonicalName": "Ngồi kéo cáp",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Seated_Cable_Rows",
+          "name": "Ngồi kéo cáp",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 12,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "keo-cap-ngoi",
+          "name": "Kéo cáp ngồi",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "bOOdeyc",
+      "canonicalId": "nhon-got-ngoi-tren-may",
+      "canonicalName": "Nhón gót ngồi trên máy",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Seated_Calf_Raise",
+          "name": "Ngồi nhón bắp chân",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "nhon-got-ngoi-tren-may",
+          "name": "Nhón gót ngồi trên máy",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "DsgkuIt",
+      "canonicalId": "nang-ta-don-sang-ngang",
+      "canonicalName": "Nâng tạ đơn sang ngang",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Side_Lateral_Raise",
+          "name": "Nâng tạ đơn sang ngang",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "nang-ta-don-sang-ngang",
+          "name": "Nâng tạ đơn sang ngang",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "j9Q5crt",
+      "canonicalId": "fedb_Stairmaster",
+      "canonicalName": "Leo cầu thang trên máy",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Stairmaster",
+          "name": "Leo cầu thang trên máy",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "fedb_Trail_Running_Walking",
+          "name": "Đi bộ trên máy bậc thang",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 9
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "ykUOVze",
+      "canonicalId": "fedb_Standing_Calf_Raises",
+      "canonicalName": "Đứng nhón bắp chân trên máy",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Standing_Calf_Raises",
+          "name": "Đứng nhón bắp chân trên máy",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 12,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "nhon-got-dung-tren-may",
+          "name": "Nhón gót đứng trên máy",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "4GqRrAk",
+      "canonicalId": "fedb_Superman",
+      "canonicalName": "Chống đẩy Superman",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": true,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 9
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Superman",
+          "name": "Chống đẩy Superman",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 9
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "superman",
+          "name": "Superman Push-Up",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": false,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "LEprlgG",
+      "canonicalId": "fedb_Wide-Grip_Lat_Pulldown",
+      "canonicalName": "Kéo xô tay rộng",
+      "existingVietnameseCandidates": 3,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 7
+      },
+      "members": [
+        {
+          "firestoreId": "fedb_Wide-Grip_Lat_Pulldown",
+          "name": "Kéo xô tay rộng",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 3,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 7
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "keo-cap-lung-xo-nam-hep",
+          "name": "Kéo cáp lưng xô nắm hẹp",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "keo-cap-lung-xo-nam-rong",
+          "name": "Kéo cáp lưng xô nắm rộng",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "YAk5dIw",
+      "canonicalId": "keo-xa-don-nam-nguoc",
+      "canonicalName": "Kéo xà đơn nắm ngược",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "keo-xa-don-nam-nguoc",
+          "name": "Kéo xà đơn nắm ngược",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "keo-xa-nam-nguoc-hep-tay",
+          "name": "Kéo xà nắm ngược hẹp tay",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "x306lCW",
+      "canonicalId": "nang-ta-don-chu-l-xoay-vai",
+      "canonicalName": "Nâng tạ đơn chữ L xoay vai",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "nang-ta-don-chu-l-xoay-vai",
+          "name": "Nâng tạ đơn chữ L xoay vai",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "nang-ta-don-chu-w",
+          "name": "Xoay vai ngoài đứng với tạ đơn",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 9
+          },
+          "status": "already_current"
+        }
+      ]
+    },
+    {
+      "sourceExerciseId": "mu5Guxt",
+      "canonicalId": "nang-ta-don-gap-nguoi-sau-vai",
+      "canonicalName": "Nâng tạ đơn gập người sau vai",
+      "existingVietnameseCandidates": 2,
+      "translatedCanonical": false,
+      "localizedCanonical": false,
+      "canonicalLanguage": {
+        "isVietnamese": true,
+        "nameVietnamese": true,
+        "guidanceVietnamese": true,
+        "vietnameseTextCount": 8
+      },
+      "members": [
+        {
+          "firestoreId": "nang-ta-don-gap-nguoi-sau-vai",
+          "name": "Nâng tạ đơn gập người sau vai",
+          "isCanonical": true,
+          "willBeLibraryVisible": true,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        },
+        {
+          "firestoreId": "nang-ta-don-sau-vai-mot-tay-tua-ghe",
+          "name": "Nâng tạ đơn sau vai một tay tựa ghế",
+          "isCanonical": false,
+          "willBeLibraryVisible": false,
+          "isActive": true,
+          "referenceCount": 0,
+          "language": {
+            "isVietnamese": true,
+            "nameVietnamese": true,
+            "guidanceVietnamese": true,
+            "vietnameseTextCount": 8
+          },
+          "status": "already_current"
+        }
+      ]
+    }
+  ]
+}

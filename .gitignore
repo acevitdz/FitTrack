@@ -33,6 +33,10 @@ migrate_working_dir/
 /build/
 /coverage/
 
+# Firebase Admin credentials must stay outside the repository.
+**/*firebase-adminsdk*.json
+**/service-account*.json
+
 # Symbolication related
 app.*.symbols
 

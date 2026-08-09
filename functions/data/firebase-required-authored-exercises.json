@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "reviewPolicy": "fittrack_authored_program_dependencies",
+  "exercises": [
+    {
+      "id": "squat",
+      "name": "Squat không tạ",
+      "englishName": "Bodyweight Squat",
+      "muscleGroup": "Đùi trước",
+      "difficulty": "Cơ bản",
+      "equipment": "Không dụng cụ",
+      "location": "Tại nhà",
+      "description": "Động tác gập gối cơ bản, ưu tiên kiểm soát thân người và hướng di chuyển của đầu gối.",
+      "secondaryMuscles": [
+        "Mông",
+        "Đùi sau",
+        "Bụng"
+      ],
+      "instructions": [
+        "Đứng hai chân rộng bằng vai, mũi chân hơi xoay ra ngoài.",
+        "Đẩy hông ra sau và gập gối để hạ người có kiểm soát.",
+        "Giữ ngực mở, bàn chân tiếp xúc chắc với sàn và đầu gối đi theo hướng mũi chân.",
+        "Đẩy đều qua bàn chân để đứng thẳng trở lại."
+      ],
+      "commonMistakes": [
+        "Để đầu gối đổ vào trong.",
+        "Nhấc gót chân hoặc gập lưng khi hạ người."
+      ],
+      "suggestedSets": 3,
+      "suggestedReps": 10,
+      "isActive": true,
+      "isLibraryVisible": true,
+      "sourceProvider": "fittrack_authored",
+      "sourceExerciseId": "squat",
+      "license": "fittrack-authored",
+      "reviewedBy": "codex_assisted_fittrack_catalog_review",
+      "catalogStatus": "published",
+      "reviewNotes": "FitTrack-authored program dependency; reviewed for schema, conservative cues, and common technique errors."
+    },
+    {
+      "id": "deadlift",
+      "name": "Deadlift với đòn tạ",
+      "englishName": "Barbell Deadlift",
+      "muscleGroup": "Đùi sau",
+      "difficulty": "Trung bình",
+      "equipment": "Đòn tạ",
+      "location": "Phòng tập",
+      "description": "Động tác gập hông với đòn tạ, yêu cầu kiểm soát lưng trung lập và đường đi của thanh tạ.",
+      "secondaryMuscles": [
+        "Mông",
+        "Lưng dưới",
+        "Lưng giữa"
+      ],
+      "instructions": [
+        "Đứng với bàn chân dưới thanh tạ, giữ thanh gần giữa bàn chân.",
+        "Gập hông và gối để nắm thanh, siết thân giữa và giữ lưng trung lập.",
+        "Đẩy sàn bằng chân, đồng thời đưa hông và vai lên cùng nhịp để đứng thẳng.",
+        "Đẩy hông ra sau và hạ thanh sát cơ thể với chuyển động có kiểm soát."
+      ],
+      "commonMistakes": [
+        "Cong lưng hoặc để thanh tạ đi quá xa cơ thể.",
+        "Giật thanh khỏi sàn hoặc ưỡn lưng quá mức khi đứng thẳng."
+      ],
+      "suggestedSets": 3,
+      "suggestedReps": 6,
+      "isActive": true,
+      "isLibraryVisible": true,
+      "sourceProvider": "fittrack_authored",
+      "sourceExerciseId": "deadlift",
+      "license": "fittrack-authored",
+      "reviewedBy": "codex_assisted_fittrack_catalog_review",
+      "catalogStatus": "published",
+      "reviewNotes": "FitTrack-authored program dependency; reviewed for schema, conservative cues, and common technique errors."
+    }
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "source": "ExerciseDB V1 OSS",
+  "reviewedAt": "2026-07-30T00:00:00Z",
+  "policy": "These records replace catalog exercises without a suitable original GIF. The localized name and coaching content describe the selected ExerciseDB animation, while the Firestore document ID stays stable for program references.",
+  "replacements": {
+    "bird-dog": {
+      "exerciseDbId": "0Yz8WdV",
+      "name": "Bò gấu",
+      "instructions": [
+        "Bắt đầu ở tư thế bốn điểm, hai tay ngay dưới vai và hai gối ngay dưới hông.",
+        "Nhấc hai gối nhẹ khỏi sàn, giữ lưng phẳng và siết cơ bụng.",
+        "Di chuyển tay phải cùng chân trái về trước, sau đó đổi sang tay trái và chân phải.",
+        "Tiếp tục bò với nhịp đều trong quãng đường hoặc thời gian mong muốn."
+      ],
+      "commonMistakes": [
+        "Nâng hông quá cao hoặc để lưng võng.",
+        "Di chuyển tay và chân cùng bên."
+      ],
+      "quickTip": "Giữ gối thấp và thân người ổn định trong suốt chuyển động."
+    },
+    "cheo-ta-don-tu-the-plank": {
+      "exerciseDbId": "b9kqlBy",
+      "name": "Chèo tạ ấm luân phiên tư thế plank",
+      "instructions": [
+        "Vào tư thế plank cao, hai tay nắm tạ ấm và hai chân mở rộng bằng hông.",
+        "Siết cơ bụng, giữ cơ thể thành một đường thẳng từ đầu đến gót chân.",
+        "Kéo một tạ về phía ngực, giữ khuỷu tay sát thân và hạn chế xoay hông.",
+        "Hạ tạ có kiểm soát rồi lặp lại với tay còn lại."
+      ],
+      "commonMistakes": [
+        "Xoay hông quá nhiều khi kéo tạ.",
+        "Để lưng võng hoặc nhô hông."
+      ],
+      "quickTip": "Mở chân rộng hơn một chút nếu cần tăng độ ổn định."
+    },
+    "chong-day-trong-cay-tuong-pike-push-up": {
+      "exerciseDbId": "sVvXT5J",
+      "name": "Chống đẩy Pike với bóng tập",
+      "instructions": [
+        "Vào tư thế chống đẩy với hai tay trên sàn và cẳng chân đặt trên bóng tập.",
+        "Siết cơ bụng, nâng hông lên cao và lăn bóng về phía hai tay để tạo hình chữ V ngược.",
+        "Gập khuỷu tay, hạ phần thân trên về phía sàn và giữ đầu thẳng hàng với hai tay.",
+        "Đẩy người lên, duỗi khuỷu tay rồi lặp lại."
+      ],
+      "commonMistakes": [
+        "Để bóng lăn mất kiểm soát.",
+        "Xòe khuỷu tay quá rộng khi hạ người."
+      ],
+      "quickTip": "Giữ chân thẳng và điều khiển bóng bằng cơ bụng."
+    },
+    "da-chan-sau-khong-ta-donkey-kick": {
+      "exerciseDbId": "0br45wL",
+      "name": "Chống đẩy kết hợp đá chân sang bên",
+      "instructions": [
+        "Bắt đầu ở tư thế chống đẩy cao, hai tay rộng hơn vai một chút và hai chân khép.",
+        "Gập khuỷu tay để hạ người, giữ lưng thẳng và cơ bụng siết.",
+        "Khi đẩy người lên, nâng một chân và đá thẳng sang bên.",
+        "Đưa chân về vị trí cũ rồi lặp lại, đổi chân sau mỗi lần chống đẩy."
+      ],
+      "commonMistakes": [
+        "Xoay hông quá mức khi đá chân.",
+        "Để lưng võng trong pha chống đẩy."
+      ],
+      "quickTip": "Ưu tiên biên độ chân có kiểm soát thay vì đá thật cao."
+    },
+    "deadlift-mot-chan-khong-ta": {
+      "exerciseDbId": "gKozT8X",
+      "name": "Romanian Deadlift một chân với tạ đơn",
+      "instructions": [
+        "Đứng hai chân rộng bằng hông, cầm tạ đơn ở tay phải và chuyển trọng lượng sang chân trái.",
+        "Gập người từ hông, hạ tạ về phía sàn đồng thời duỗi chân phải ra sau.",
+        "Giữ lưng thẳng, gối trụ hơi chùng và hạ đến khi thân người gần song song với sàn.",
+        "Siết mông và đùi sau để trở về tư thế đứng, sau đó đổi bên."
+      ],
+      "commonMistakes": [
+        "Cong lưng hoặc xoay hông sang bên.",
+        "Khóa cứng gối chân trụ."
+      ],
+      "quickTip": "Nhìn xuống sàn phía trước để giữ cổ và cột sống trung lập."
+    },
+    "di-bo-cua-bang-day-khang-luc": {
+      "exerciseDbId": "O95afRA",
+      "name": "Đi bộ Monster với dây kháng lực",
+      "equipments": [
+        "resistance band"
+      ],
+      "instructions": [
+        "Quấn dây kháng lực quanh hai cổ chân và đứng hai chân rộng bằng vai.",
+        "Hơi chùng gối, đẩy hông ra sau và duy trì lực căng trên dây.",
+        "Bước chân phải sang bên rồi đưa chân trái theo nhưng không để hai chân chạm nhau.",
+        "Lặp lại đủ số bước rồi đổi hướng."
+      ],
+      "commonMistakes": [
+        "Để hai gối đổ vào trong.",
+        "Mất lực căng của dây giữa các bước."
+      ],
+      "quickTip": "Giữ mũi chân hướng về trước và bước ngắn, có kiểm soát."
+    },
+    "duoi-tay-sau-bang-day-khang-luc": {
+      "exerciseDbId": "obe5LMq",
+      "name": "Duỗi tay sau sang bên với dây kháng lực",
+      "instructions": [
+        "Đứng hai chân rộng bằng vai, cầm dây bằng hai tay với lòng bàn tay hướng xuống.",
+        "Đưa hai cánh tay ngang sang hai bên và giữ chúng song song với sàn.",
+        "Gập khuỷu tay để đưa hai bàn tay về gần vai nhưng giữ bắp tay cố định.",
+        "Duỗi khuỷu tay trở lại vị trí ban đầu rồi lặp lại."
+      ],
+      "commonMistakes": [
+        "Hạ khuỷu tay khỏi vị trí ngang vai.",
+        "Dùng quán tính thay vì kiểm soát dây."
+      ],
+      "quickTip": "Chọn lực dây nhẹ để giữ khuỷu tay ổn định."
+    },
+    "ep-nguc-bang-day-khang-luc": {
+      "exerciseDbId": "sTfvVsG",
+      "name": "Ép vai sau với dây kháng lực",
+      "instructions": [
+        "Cố định dây ở ngang ngực và đứng đối diện điểm neo.",
+        "Cầm dây bằng hai tay, duỗi tay ra trước và giữ vai hạ xuống.",
+        "Mở hai tay sang hai bên đến khi song song với sàn, đồng thời ép hai bả vai.",
+        "Từ từ đưa hai tay về trước rồi lặp lại."
+      ],
+      "commonMistakes": [
+        "Nhún vai lên gần tai.",
+        "Cong lưng hoặc giật dây."
+      ],
+      "quickTip": "Tập trung ép bả vai thay vì kéo bằng cánh tay."
+    },
+    "fedb_Bicycling": {
+      "exerciseDbId": "a8VDgLw",
+      "name": "Đạp xe tại chỗ nhịp nhẹ",
+      "instructions": [
+        "Điều chỉnh chiều cao yên để gối còn hơi chùng khi bàn đạp ở vị trí thấp nhất.",
+        "Đặt hai chân chắc trên bàn đạp và giữ lưng thẳng.",
+        "Đạp với nhịp thoải mái, đều và duy trì cơ bụng hoạt động.",
+        "Tăng lực cản khi cần, sau đó giảm dần nhịp để thả lỏng trước khi dừng."
+      ],
+      "commonMistakes": [
+        "Đặt yên quá thấp làm gối gập quá nhiều.",
+        "Gù lưng hoặc đạp giật cục."
+      ],
+      "quickTip": "Giữ nhịp đạp ổn định trước khi tăng lực cản."
+    },
+    "fedb_Bodyweight_Squat": {
+      "exerciseDbId": "9E25EOx",
+      "name": "Split Squat không tạ",
+      "instructions": [
+        "Đứng thẳng rồi bước một chân về trước khoảng hai bước chân.",
+        "Hạ người bằng cách gập hai gối, giữ thân trên thẳng.",
+        "Dừng khi đùi trước gần song song với sàn và gối sau gần chạm đất.",
+        "Đẩy qua gót chân trước để đứng lên, hoàn thành số lần rồi đổi chân."
+      ],
+      "commonMistakes": [
+        "Để gối trước đổ vào trong.",
+        "Bước chân quá hẹp làm mất thăng bằng."
+      ],
+      "quickTip": "Giữ trọng tâm ở giữa hai chân và thân người thẳng."
+    },
+    "fedb_Childs_Pose": {
+      "exerciseDbId": "2Dk4xQV",
+      "name": "Giãn cơ Frog Rocking",
+      "instructions": [
+        "Quỳ trên sàn, mở hai gối thoải mái và đặt hai tay phía trước.",
+        "Giữ lưng trung lập rồi từ từ đẩy hông ra sau.",
+        "Dừng ở vị trí cảm nhận độ căng dễ chịu ở hông và mông.",
+        "Đưa trọng lượng về trước rồi tiếp tục lắc chậm theo biên độ kiểm soát."
+      ],
+      "commonMistakes": [
+        "Ép hông quá sâu gây đau.",
+        "Cong lưng và nín thở."
+      ],
+      "quickTip": "Chỉ di chuyển trong biên độ không gây đau ở hông hoặc gối."
+    },
+    "fedb_Clean_and_Jerk": {
+      "exerciseDbId": "vzAxBtt",
+      "name": "Clean and Jerk một tay với tạ ấm",
+      "instructions": [
+        "Đứng hai chân rộng bằng vai, cầm tạ ấm bằng một tay.",
+        "Gập nhẹ gối và bản lề hông để đưa tạ xuống giữa hai chân.",
+        "Duỗi mạnh hông và gối để đưa tạ lên vị trí trước vai.",
+        "Nhún nhẹ rồi đẩy tạ qua đầu đến khi tay duỗi thẳng.",
+        "Hạ tạ có kiểm soát và lặp lại trước khi đổi tay."
+      ],
+      "commonMistakes": [
+        "Dùng cánh tay kéo tạ thay vì phát lực từ hông.",
+        "Để tạ va mạnh vào cẳng tay."
+      ],
+      "quickTip": "Giữ tạ gần cơ thể trong cả pha clean và pha đẩy."
+    },
+    "fedb_Isometric_Neck_Exercise_-_Front_And_Back": {
+      "exerciseDbId": "oQRJYkC",
+      "name": "Giãn cổ sang bên có hỗ trợ tay",
+      "instructions": [
+        "Ngồi hoặc đứng thẳng, thả lỏng hai vai.",
+        "Nghiêng đầu sang phải, đưa tai phải về phía vai phải.",
+        "Đặt tay phải lên phía trái đầu và kéo rất nhẹ để tăng độ giãn.",
+        "Giữ 15–30 giây rồi lặp lại ở bên còn lại."
+      ],
+      "commonMistakes": [
+        "Kéo đầu quá mạnh.",
+        "Nhấc vai lên trong khi giãn."
+      ],
+      "quickTip": "Giữ lực kéo nhẹ và dừng ngay nếu thấy đau hoặc tê."
+    },
+    "fedb_Isometric_Neck_Exercise_-_Sides": {
+      "exerciseDbId": "x2chWLO",
+      "name": "Giãn cổ sang bên",
+      "instructions": [
+        "Ngồi hoặc đứng thẳng với hai vai thả lỏng.",
+        "Từ từ nghiêng đầu sang một bên, đưa tai về phía vai.",
+        "Giữ vị trí giãn trong 15–30 giây và thở đều.",
+        "Trở về giữa rồi thực hiện với bên còn lại."
+      ],
+      "commonMistakes": [
+        "Xoay cằm thay vì nghiêng đầu sang bên.",
+        "Nín thở hoặc nhún vai."
+      ],
+      "quickTip": "Không cần dùng tay; hãy để trọng lượng đầu tạo lực giãn nhẹ."
+    },
+    "fedb_Plank": {
+      "exerciseDbId": "VBAWRPG",
+      "name": "Plank trước có thêm tạ",
+      "instructions": [
+        "Nằm sấp, đặt hai cẳng tay trên sàn với khuỷu tay ngay dưới vai.",
+        "Duỗi chân, chống mũi chân và đặt tạ ổn định trên lưng với người hỗ trợ.",
+        "Siết cơ bụng và mông, nâng người thành một đường thẳng từ đầu đến gót.",
+        "Giữ tư thế trong thời gian mong muốn rồi hạ người có kiểm soát."
+      ],
+      "commonMistakes": [
+        "Để hông võng hoặc nâng quá cao.",
+        "Đặt tạ lên vùng thắt lưng."
+      ],
+      "quickTip": "Chỉ thêm tạ khi đã giữ plank không tạ đúng kỹ thuật."
+    },
+    "fedb_Rowing_Stationary": {
+      "exerciseDbId": "SJqRxOt",
+      "name": "Chèo cáp ngồi với dây thừng",
+      "instructions": [
+        "Ngồi trước máy cáp, đặt chân chắc và gối hơi chùng.",
+        "Nắm hai đầu dây thừng, giữ lưng thẳng và tay duỗi trước người.",
+        "Kéo dây về thân, đưa khuỷu tay ra sau và ép hai bả vai.",
+        "Dừng ngắn ở cuối biên độ rồi duỗi tay chậm về vị trí đầu."
+      ],
+      "commonMistakes": [
+        "Ngả thân quá nhiều để lấy đà.",
+        "Nhún vai khi kéo."
+      ],
+      "quickTip": "Bắt đầu chuyển động bằng cách kéo bả vai về sau."
+    },
+    "fedb_Running_Treadmill": {
+      "exerciseDbId": "rjiM4L3",
+      "name": "Đi bộ trên máy chạy bộ có độ dốc",
+      "instructions": [
+        "Chọn độ dốc và tốc độ phù hợp trước khi bắt đầu.",
+        "Đứng giữa băng chạy, giữ thân người thẳng và mắt nhìn về trước.",
+        "Đi bộ với bước chân tự nhiên, siết nhẹ cơ bụng và hạn chế bám tay vịn.",
+        "Giảm dần độ dốc và tốc độ để thả lỏng trước khi dừng."
+      ],
+      "commonMistakes": [
+        "Bám tay vịn và ngả người ra sau.",
+        "Chọn độ dốc quá cao làm mất dáng đi."
+      ],
+      "quickTip": "Tăng độ dốc từng mức nhỏ sau khi đã duy trì được nhịp ổn định."
+    },
+    "fedb_Snatch": {
+      "exerciseDbId": "xHKN2s8",
+      "name": "Snatch đòn tạ một tay",
+      "instructions": [
+        "Đứng hai chân rộng bằng vai và nắm giữa đòn tạ bằng một tay.",
+        "Hạ hông, giữ ngực mở và lưng trung lập.",
+        "Duỗi mạnh hông, gối và cổ chân để đưa đòn tạ đi lên sát cơ thể.",
+        "Luồn khuỷu tay xuống dưới và khóa tay thẳng trên đầu.",
+        "Hạ đòn tạ có kiểm soát rồi đổi tay sau khi hoàn thành số lần."
+      ],
+      "commonMistakes": [
+        "Kéo tạ xa khỏi cơ thể.",
+        "Khóa tay trên đầu khi thân người chưa ổn định."
+      ],
+      "quickTip": "Dùng mức tạ nhẹ để làm chủ đường đi của đòn tạ một tay."
+    },
+    "fedb_Superman": {
+      "exerciseDbId": "4GqRrAk",
+      "name": "Superman Push-Up",
+      "instructions": [
+        "Bắt đầu ở tư thế plank cao, hai tay rộng hơn vai một chút.",
+        "Hạ người như chống đẩy và giữ cơ bụng siết.",
+        "Đồng thời nâng tay phải và chân trái duỗi thẳng khỏi sàn.",
+        "Đặt tay chân xuống, đẩy người lên rồi lặp lại với bên đối diện."
+      ],
+      "commonMistakes": [
+        "Xoay hông khi nâng tay và chân.",
+        "Để lưng võng trong pha chống đẩy."
+      ],
+      "quickTip": "Giảm biên độ chống đẩy nếu chưa giữ được thân người ổn định."
+    },
+    "fedb_T-Bar_Row_with_Handle": {
+      "exerciseDbId": "BgljGjd",
+      "name": "Chèo T-Bar ngược trên máy",
+      "instructions": [
+        "Điều chỉnh ghế và bàn đặt chân, sau đó áp ngực chắc vào đệm.",
+        "Nắm tay cầm rộng hơn vai một chút và giữ lưng trung lập.",
+        "Kéo tay cầm về ngực, đưa khuỷu tay ra sau và ép hai bả vai.",
+        "Dừng ngắn rồi duỗi tay chậm về vị trí ban đầu."
+      ],
+      "commonMistakes": [
+        "Nhấc ngực khỏi đệm để lấy đà.",
+        "Nhún vai khi kéo."
+      ],
+      "quickTip": "Giữ ngực áp đệm để tập trung lực vào lưng trên."
+    },
+    "fedb_Trail_Running_Walking": {
+      "exerciseDbId": "j9Q5crt",
+      "name": "Đi bộ trên máy bậc thang",
+      "instructions": [
+        "Điều chỉnh máy bậc thang ở mức tốc độ thoải mái.",
+        "Bước lên máy và chỉ đặt nhẹ tay lên tay vịn để giữ thăng bằng.",
+        "Luân phiên bước hai chân, giữ thân người thẳng và cơ bụng hoạt động.",
+        "Tăng tốc độ từ từ, sau đó giảm nhịp để thả lỏng trước khi dừng."
+      ],
+      "commonMistakes": [
+        "Dồn trọng lượng lên tay vịn.",
+        "Cúi người quá nhiều khi bước."
+      ],
+      "quickTip": "Đặt cả bàn chân lên bậc để mông và đùi làm việc hiệu quả."
+    },
+    "gap-bung-cheo-bicycle-crunch": {
+      "exerciseDbId": "tZkGYZ9",
+      "name": "Bicycle Crunch với dây kháng lực",
+      "instructions": [
+        "Nằm ngửa, đặt tay sau đầu và tạo lực căng phù hợp với dây.",
+        "Nâng hai chân, kéo gối phải về ngực đồng thời xoay khuỷu tay trái về phía gối.",
+        "Duỗi chân phải và đổi bên, đưa gối trái về phía khuỷu tay phải.",
+        "Tiếp tục luân phiên như động tác đạp xe và giữ lưng dưới ổn định."
+      ],
+      "commonMistakes": [
+        "Kéo cổ bằng hai tay.",
+        "Thực hiện quá nhanh làm lưng dưới bật khỏi sàn."
+      ],
+      "quickTip": "Xoay từ lồng ngực, không chỉ đưa khuỷu tay về phía gối."
+    },
+    "gap-bung-chu-v-v-up": {
+      "exerciseDbId": "H6ETwO9",
+      "name": "V-Up với dây kháng lực",
+      "instructions": [
+        "Nằm ngửa, hai chân duỗi và hai tay đưa qua đầu trong khi giữ dây.",
+        "Siết cơ bụng, đồng thời nâng hai chân và thân trên khỏi sàn.",
+        "Đưa hai tay về phía mũi chân để tạo hình chữ V.",
+        "Dừng ngắn rồi hạ người chậm về vị trí ban đầu."
+      ],
+      "commonMistakes": [
+        "Dùng quán tính để bật người lên.",
+        "Cong lưng hoặc nín thở."
+      ],
+      "quickTip": "Giảm biên độ nếu lưng dưới rời sàn quá sớm."
+    },
+    "gap-goi-bang-day-khang-luc": {
+      "exerciseDbId": "17lJ1kr",
+      "name": "Gập gối nằm trên máy",
+      "instructions": [
+        "Điều chỉnh máy và chọn mức tạ phù hợp.",
+        "Nằm sấp, đặt gót chân dưới đệm cần kéo và giữ hông áp xuống ghế.",
+        "Gập gối để kéo đệm về phía mông, giữ thân trên cố định.",
+        "Dừng ngắn ở cuối biên độ rồi hạ tạ chậm về vị trí đầu."
+      ],
+      "commonMistakes": [
+        "Nhấc hông khỏi đệm khi kéo.",
+        "Thả tạ rơi quá nhanh."
+      ],
+      "quickTip": "Giữ bụng áp ghế và siết đùi sau ở cuối biên độ."
+    },
+    "keo-cap-cao-hinh-chu-y": {
+      "exerciseDbId": "mTT3KLn",
+      "name": "Nâng vai trước bằng cáp",
+      "instructions": [
+        "Đứng vững trước máy cáp và nắm tay cầm bằng kiểu nắm sấp.",
+        "Giữ lưng thẳng, cơ bụng siết và cánh tay gần như duỗi.",
+        "Nâng tay cầm ra trước đến khi cánh tay song song với sàn.",
+        "Dừng ngắn rồi hạ cáp chậm về vị trí ban đầu."
+      ],
+      "commonMistakes": [
+        "Ngả người ra sau để lấy đà.",
+        "Nâng tay cao quá vai."
+      ],
+      "quickTip": "Dùng mức tạ nhẹ để vai trước điều khiển toàn bộ chuyển động."
+    },
+    "keo-cap-mat-face-pull": {
+      "exerciseDbId": "ZfyAGhK",
+      "name": "Chèo vai sau đứng với cáp dây thừng",
+      "instructions": [
+        "Đứng đối diện máy cáp, cầm hai đầu dây thừng và bước lùi để tạo lực căng.",
+        "Giữ lưng thẳng, vai hạ xuống và hai tay duỗi trước người.",
+        "Kéo dây về thân, đưa khuỷu tay ra sau và ép hai bả vai.",
+        "Dừng ngắn rồi duỗi tay chậm về vị trí ban đầu."
+      ],
+      "commonMistakes": [
+        "Ngả thân ra sau để kéo tạ.",
+        "Nhún vai lên gần tai."
+      ],
+      "quickTip": "Tập trung đưa khuỷu tay ra sau thay vì chỉ kéo bằng bàn tay."
+    },
+    "nang-chan-sang-ngang-nam-nghieng": {
+      "exerciseDbId": "mQ1tBXn",
+      "name": "Nâng chân ngoài hông nằm nghiêng",
+      "instructions": [
+        "Nằm nghiêng, hai chân duỗi thẳng và xếp chồng lên nhau.",
+        "Đặt tay dưới đầu để hỗ trợ và giữ hông vuông góc với sàn.",
+        "Siết cơ bụng rồi nâng chân trên cao nhất có thể mà không xoay hông.",
+        "Dừng ngắn, hạ chân chậm rồi đổi bên sau khi hoàn thành số lần."
+      ],
+      "commonMistakes": [
+        "Ngả người ra sau khi nâng chân.",
+        "Xoay mũi chân lên trần."
+      ],
+      "quickTip": "Giữ mũi chân hướng về trước để tập trung vào cơ dạng hông."
+    },
+    "nang-hong-ta-don": {
+      "exerciseDbId": "qKBpF7I",
+      "name": "Glute Bridge với đòn tạ",
+      "instructions": [
+        "Nằm ngửa, gập gối, đặt hai chân trên sàn và đặt đòn tạ ngang hông.",
+        "Giữ chắc đòn tạ, siết cơ bụng và mông.",
+        "Đẩy qua gót chân để nâng hông đến khi thân tạo đường thẳng từ gối đến vai.",
+        "Siết mông ở đỉnh rồi hạ hông chậm xuống sàn."
+      ],
+      "commonMistakes": [
+        "Ưỡn lưng quá mức ở đỉnh.",
+        "Đẩy bằng mũi chân thay vì gót chân."
+      ],
+      "quickTip": "Dùng đệm bọc đòn để bảo vệ vùng hông."
+    },
+    "nang-ta-don-chu-w": {
+      "exerciseDbId": "x306lCW",
+      "name": "Xoay vai ngoài đứng với tạ đơn",
+      "instructions": [
+        "Đứng thẳng, cầm tạ đơn ở hai tay với lòng bàn tay hướng vào thân.",
+        "Nâng cánh tay sang hai bên đến ngang vai, khuỷu tay hơi gập.",
+        "Giữ khuỷu tay cố định rồi xoay cẳng tay lên trên về phía đầu.",
+        "Dừng ngắn và xoay tạ chậm về vị trí ban đầu."
+      ],
+      "commonMistakes": [
+        "Hạ khuỷu tay trong khi xoay.",
+        "Dùng tạ quá nặng làm mất biên độ."
+      ],
+      "quickTip": "Chọn tạ nhẹ và giữ vai hạ xuống trong suốt động tác."
+    },
+    "nang-ta-don-hinh-chu-y": {
+      "exerciseDbId": "6e2DcYX",
+      "name": "Nâng vai trên ghế nghiêng với tạ đơn",
+      "instructions": [
+        "Chỉnh ghế nghiêng khoảng 45 độ và ngồi tựa lưng, mỗi tay cầm một tạ.",
+        "Đưa tạ lên ngang vai với lòng bàn tay hướng về trước.",
+        "Đẩy tạ lên trên đầu, giữ khuỷu tay hơi chùng và thân người áp ghế.",
+        "Dừng ngắn rồi hạ tạ chậm về ngang vai."
+      ],
+      "commonMistakes": [
+        "Ưỡn lưng khỏi ghế.",
+        "Khóa khuỷu tay quá mạnh ở đỉnh."
+      ],
+      "quickTip": "Giữ xương sườn hạ xuống để tránh ưỡn lưng."
+    },
+    "nang-ta-sang-ngang-bang-day-khang-luc": {
+      "exerciseDbId": "sTg7iys",
+      "name": "Nâng vai trước bằng dây kháng lực",
+      "instructions": [
+        "Đứng hai chân rộng bằng vai và cầm dây trước đùi, lòng bàn tay hướng xuống.",
+        "Giữ tay gần như duỗi và thân người thẳng.",
+        "Nâng dây ra trước đến khi hai tay song song với sàn.",
+        "Dừng ngắn rồi hạ dây chậm về vị trí ban đầu."
+      ],
+      "commonMistakes": [
+        "Ngả người ra sau để lấy đà.",
+        "Nâng tay cao quá vai."
+      ],
+      "quickTip": "Giữ lực căng liên tục và dùng dây có mức kháng lực vừa phải."
+    },
+    "nang-ta-sau-vai-bang-day-khang-luc": {
+      "exerciseDbId": "tc5dYrf",
+      "name": "Chèo vai sau đứng với dây kháng lực",
+      "instructions": [
+        "Đứng lên giữa dây, hai chân rộng bằng vai và cầm hai đầu dây.",
+        "Chùng gối, gập người từ hông và giữ lưng thẳng.",
+        "Kéo hai tay về ngực, đưa khuỷu tay ra sau và ép hai bả vai.",
+        "Dừng ngắn rồi duỗi tay chậm về vị trí ban đầu."
+      ],
+      "commonMistakes": [
+        "Cong lưng khi gập người.",
+        "Nhún vai hoặc giật dây."
+      ],
+      "quickTip": "Giữ khuỷu tay mở để vai sau tham gia nhiều hơn."
+    },
+    "nordic-hamstring-curl": {
+      "exerciseDbId": "ms7tjSG",
+      "name": "Gập gối ngược có ghế hỗ trợ",
+      "instructions": [
+        "Nằm sấp trên ghế, đặt hông sát mép và duỗi hai chân ra sau.",
+        "Giữ chắc hai bên ghế để cố định thân trên.",
+        "Gập gối, kéo gót chân về phía mông trong khi giữ hông ổn định.",
+        "Dừng ngắn rồi duỗi chân chậm về vị trí ban đầu."
+      ],
+      "commonMistakes": [
+        "Nhấc hông hoặc cong lưng khi gập gối.",
+        "Thả chân xuống quá nhanh."
+      ],
+      "quickTip": "Siết cơ bụng để giữ xương chậu ổn định trên ghế."
+    },
+    "plank": {
+      "exerciseDbId": "CosupLu",
+      "name": "Plank trước kết hợp xoay người",
+      "instructions": [
+        "Vào tư thế plank cao với hai tay ngay dưới vai và thân người thẳng.",
+        "Siết cơ bụng và mông để giữ hông ổn định.",
+        "Xoay thân sang phải đồng thời đưa tay phải lên trần.",
+        "Trở về plank rồi lặp lại sang bên trái."
+      ],
+      "commonMistakes": [
+        "Để hông võng hoặc xoay quá nhanh.",
+        "Dồn vai vượt quá cổ tay."
+      ],
+      "quickTip": "Mở chân rộng hơn nếu cần giữ hông ổn định khi xoay."
+    },
+    "plank-nghieng-side-plank": {
+      "exerciseDbId": "5VXmnV5",
+      "name": "Plank nghiêng trên mặt phẳng nghiêng",
+      "instructions": [
+        "Nằm nghiêng với hai chân duỗi, xếp chồng lên nhau và thân trên hướng về bề mặt nâng cao.",
+        "Đặt cẳng tay lên bề mặt nâng cao ngay dưới vai, khuỷu tay gập 90 độ.",
+        "Siết cơ bụng rồi nâng hông để cơ thể tạo thành một đường thẳng.",
+        "Giữ đủ thời gian, hạ hông có kiểm soát rồi đổi bên."
+      ],
+      "commonMistakes": [
+        "Để hông rơi xuống.",
+        "Đặt khuỷu tay quá xa vai."
+      ],
+      "quickTip": "Có thể đặt chân trên trước chân dưới để tăng thăng bằng."
+    },
+    "plank-ngua-reverse-plank": {
+      "exerciseDbId": "tFToB7l",
+      "name": "Reverse Plank nâng chân luân phiên",
+      "instructions": [
+        "Ngồi duỗi chân, đặt hai tay sau lưng với các ngón tay hướng về chân.",
+        "Ấn tay xuống sàn và nâng hông lên tư thế reverse plank.",
+        "Siết cơ bụng rồi nâng một chân thẳng lên mà không để hông hạ.",
+        "Hạ chân, đổi bên và tiếp tục luân phiên."
+      ],
+      "commonMistakes": [
+        "Để hông rơi khi nâng chân.",
+        "Rụt vai hoặc khóa khuỷu tay quá mạnh."
+      ],
+      "quickTip": "Giữ ngực mở và ép gót chân trụ xuống sàn."
+    },
+    "squat": {
+      "exerciseDbId": "QChZi3x",
+      "name": "Squat kết hợp vươn tay qua đầu",
+      "instructions": [
+        "Đứng hai chân rộng bằng vai, mũi chân hơi xoay ra ngoài.",
+        "Đẩy hông ra sau và gập gối để hạ xuống tư thế squat.",
+        "Đứng lên đồng thời vươn hai tay qua đầu về phía trần.",
+        "Hạ tay, trở lại squat và lặp lại."
+      ],
+      "commonMistakes": [
+        "Để gối đổ vào trong.",
+        "Nhấc gót chân khi hạ squat."
+      ],
+      "quickTip": "Giữ ngực mở và đẩy đều qua toàn bộ bàn chân."
+    },
+    "squat-khong-ta": {
+      "exerciseDbId": "5BZHW9s",
+      "name": "Squat vươn tay qua đầu kết hợp xoay",
+      "instructions": [
+        "Đứng hai chân rộng bằng vai và mũi chân hơi xoay ra ngoài.",
+        "Đẩy hông ra sau, gập gối và hạ xuống tư thế squat.",
+        "Khi đứng lên, vươn hai tay qua đầu và xoay thân sang một bên.",
+        "Squat lần nữa rồi xoay sang bên đối diện, tiếp tục luân phiên."
+      ],
+      "commonMistakes": [
+        "Xoay từ gối thay vì từ thân trên.",
+        "Để gối đổ vào trong khi squat."
+      ],
+      "quickTip": "Giữ hông hướng về trước và chỉ xoay lồng ngực."
+    },
+    "squat-tuong-wall-sit": {
+      "exerciseDbId": "sVQCCeG",
+      "name": "Wall Sit nâng gối luân phiên",
+      "instructions": [
+        "Đứng tựa lưng vào tường, hai chân rộng bằng hông.",
+        "Trượt lưng xuống đến khi hai gối gập khoảng 90 độ.",
+        "Giữ hông ổn định rồi nâng gối phải về phía ngực.",
+        "Hạ chân phải, nâng gối trái và tiếp tục luân phiên."
+      ],
+      "commonMistakes": [
+        "Để gối đổ vào trong.",
+        "Đẩy lưng khỏi tường khi nâng chân."
+      ],
+      "quickTip": "Ép toàn bộ lưng vào tường và nâng chân với biên độ nhỏ."
+    },
+    "superman": {
+      "exerciseDbId": "4GqRrAk",
+      "name": "Superman Push-Up",
+      "instructions": [
+        "Bắt đầu ở tư thế plank cao, hai tay rộng hơn vai một chút.",
+        "Hạ người như chống đẩy và giữ thân người ổn định.",
+        "Nâng tay phải và chân trái duỗi thẳng khỏi sàn trong pha hạ.",
+        "Đặt tay chân xuống, đẩy người lên rồi lặp lại với bên đối diện."
+      ],
+      "commonMistakes": [
+        "Xoay hông khi nâng tay và chân.",
+        "Để lưng võng hoặc nín thở."
+      ],
+      "quickTip": "Thực hiện chậm để giữ thăng bằng khi đổi bên."
+    }
+  }
+}
