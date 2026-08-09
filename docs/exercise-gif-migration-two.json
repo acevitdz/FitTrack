@@ -1,0 +1,313 @@
+{
+  "generatedAt": "2026-08-01T06:10:29.749Z",
+  "project": "fittrack-cse441-6c062",
+  "source": {
+    "provider": "ExerciseDB V1 OSS",
+    "apiUrl": "https://oss.exercisedb.dev/api/v1/exercises",
+    "exerciseCount": 1500
+  },
+  "storage": {
+    "bucket": "fittrack-cse441-6c062.firebasestorage.app",
+    "contentType": "image/webp",
+    "cacheControl": "public,max-age=31536000,immutable",
+    "maximumWidth": 720,
+    "targetMaximumBytes": 3145728
+  },
+  "summary": {
+    "firestoreExerciseCount": 234,
+    "eligiblePublicExerciseCount": 208,
+    "uniqueMatches": 208,
+    "reviewedNearMatches": 158,
+    "contentReplacements": 1,
+    "alreadyCurrent": 206,
+    "matchedForUpdate": 2,
+    "selectedForUpdate": 2,
+    "mediaInvalid": 0,
+    "unmatched": 0,
+    "ambiguous": 0,
+    "committed": true,
+    "verified": 2
+  },
+  "selected": [
+    {
+      "firestoreId": "day-nguc-tren-may",
+      "firestoreName": "Đẩy ngực trên máy",
+      "englishName": "lever chest press",
+      "matchedName": "lever chest press",
+      "matchedNameSource": "englishName",
+      "fuzzyName": "lever chest press",
+      "fuzzyNameSource": "englishName",
+      "matchStrategy": "reviewed_near_alias",
+      "reviewedNearAlias": {
+        "exerciseDbId": "DOoWcnA",
+        "reason": "Lever chest press"
+      },
+      "contentReplacement": null,
+      "sourceProvider": "fittrack_authored",
+      "sourceExerciseId": "day-nguc-tren-may",
+      "muscleGroup": "Ngực",
+      "equipment": "Máy tập",
+      "equipments": [
+        "leverage machine"
+      ],
+      "bodyParts": [
+        "chest"
+      ],
+      "targetMuscles": [
+        "pectorals"
+      ],
+      "primaryMuscle": "nguc",
+      "secondaryMuscles": [
+        "Tay sau",
+        "Vai"
+      ],
+      "fieldNames": [
+        "catalogStatus",
+        "commonMistakes",
+        "createdAt",
+        "description",
+        "difficulty",
+        "englishName",
+        "equipment",
+        "id",
+        "imageMediaType",
+        "imageSourceExerciseId",
+        "imageSourceProvider",
+        "imageSourceUrl",
+        "imageUpdatedAt",
+        "imageUrl",
+        "instructions",
+        "isActive",
+        "isLibraryVisible",
+        "license",
+        "location",
+        "muscleGroup",
+        "name",
+        "primaryMuscle",
+        "publishedAt",
+        "publishedBy",
+        "quickTip",
+        "reviewNotes",
+        "reviewStatus",
+        "reviewedAt",
+        "reviewedBy",
+        "secondaryMuscles",
+        "sourceExerciseId",
+        "sourceProvider",
+        "sourceUpdatedAt",
+        "sourceUrl",
+        "suggestedReps",
+        "suggestedRestSeconds",
+        "suggestedSets",
+        "updatedAt"
+      ],
+      "currentImageUrl": "https://static.exercisedb.dev/media/DOoWcnA.gif",
+      "firestoreDocumentName": "projects/fittrack-cse441-6c062/databases/(default)/documents/exercises/day-nguc-tren-may",
+      "firestoreUpdateTime": "2026-07-31T03:59:43.596220Z",
+      "exerciseDbId": "DOoWcnA",
+      "exerciseDbName": "lever chest press",
+      "exerciseDbSecondaryMuscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "exerciseDbInstructions": [
+        "Step:1 Adjust the seat height and position yourself on the machine with your back flat against the pad.",
+        "Step:2 Grasp the handles with an overhand grip and position your elbows at a 90-degree angle.",
+        "Step:3 Push the handles forward until your arms are fully extended, exhaling during the movement.",
+        "Step:4 Pause briefly at the end of the movement, then slowly return to the starting position, inhaling as you do so.",
+        "Step:5 Repeat for the desired number of repetitions."
+      ],
+      "gifUrl": "https://static.exercisedb.dev/media/DOoWcnA.gif",
+      "contentFields": null,
+      "status": "update",
+      "mediaCheck": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/gif",
+        "contentLength": "115475"
+      },
+      "storedMedia": {
+        "downloadUrl": "https://firebasestorage.googleapis.com/v0/b/fittrack-cse441-6c062.firebasestorage.app/o/exercise-templates%2Fday-nguc-tren-may%2Fdemo-b7893f7bbf14.webp?alt=media&token=b7893f7b-bf14-4925-8996-c3cb9b951661",
+        "storagePath": "exercise-templates/day-nguc-tren-may/demo-b7893f7bbf14.webp",
+        "contentType": "image/webp",
+        "cacheControl": "public,max-age=31536000,immutable",
+        "width": 180,
+        "height": 180,
+        "frameCount": 12,
+        "size": 42236,
+        "sourceSize": 115475,
+        "contentHash": "b7893f7bbf147925c996c3cb9b9516618ba47a95e4083e43272389fe1a358958"
+      }
+    },
+    {
+      "firestoreId": "squat",
+      "firestoreName": "Squat không tạ",
+      "englishName": "Bodyweight Squat",
+      "matchedName": "Bodyweight Squat",
+      "matchedNameSource": "englishName",
+      "fuzzyName": "Bodyweight Squat",
+      "fuzzyNameSource": "englishName",
+      "matchStrategy": "content_replacement",
+      "reviewedNearAlias": null,
+      "contentReplacement": {
+        "exerciseDbId": "QChZi3x",
+        "name": "Squat kết hợp vươn tay qua đầu",
+        "instructions": [
+          "Đứng hai chân rộng bằng vai, mũi chân hơi xoay ra ngoài.",
+          "Đẩy hông ra sau và gập gối để hạ xuống tư thế squat.",
+          "Đứng lên đồng thời vươn hai tay qua đầu về phía trần.",
+          "Hạ tay, trở lại squat và lặp lại."
+        ],
+        "commonMistakes": [
+          "Để gối đổ vào trong.",
+          "Nhấc gót chân khi hạ squat."
+        ],
+        "quickTip": "Giữ ngực mở và đẩy đều qua toàn bộ bàn chân."
+      },
+      "sourceProvider": "fittrack_authored",
+      "sourceExerciseId": "squat",
+      "muscleGroup": "Đùi trước",
+      "equipment": "Không dụng cụ",
+      "equipments": [
+        "body weight"
+      ],
+      "bodyParts": [
+        "upper legs"
+      ],
+      "targetMuscles": [
+        "quads"
+      ],
+      "primaryMuscle": null,
+      "secondaryMuscles": [
+        "Mông",
+        "Đùi sau",
+        "Bụng"
+      ],
+      "fieldNames": [
+        "bodyParts",
+        "catalogStatus",
+        "commonMistakes",
+        "contentSourceExerciseId",
+        "contentSourceProvider",
+        "contentSourceUrl",
+        "contentUpdatedAt",
+        "description",
+        "difficulty",
+        "englishName",
+        "equipment",
+        "equipments",
+        "id",
+        "imageMediaType",
+        "imageSourceExerciseId",
+        "imageSourceProvider",
+        "imageSourceUrl",
+        "imageUpdatedAt",
+        "imageUrl",
+        "instructions",
+        "isActive",
+        "isLibraryVisible",
+        "license",
+        "location",
+        "muscleGroup",
+        "name",
+        "publishedAt",
+        "publishedBy",
+        "quickTip",
+        "reviewNotes",
+        "reviewStatus",
+        "reviewedAt",
+        "reviewedBy",
+        "secondaryMuscles",
+        "sourceExerciseId",
+        "sourceInstructions",
+        "sourceProvider",
+        "suggestedReps",
+        "suggestedSets",
+        "targetMuscles",
+        "updatedAt"
+      ],
+      "currentImageUrl": null,
+      "firestoreDocumentName": "projects/fittrack-cse441-6c062/databases/(default)/documents/exercises/squat",
+      "firestoreUpdateTime": "2026-07-31T03:59:43.596220Z",
+      "exerciseDbId": "QChZi3x",
+      "exerciseDbName": "squat to overhead reach",
+      "exerciseDbSecondaryMuscles": [
+        "glutes",
+        "hamstrings",
+        "core"
+      ],
+      "exerciseDbInstructions": [
+        "Step:1 Stand with your feet shoulder-width apart and toes slightly turned out.",
+        "Step:2 Lower your body down into a squat position by bending your knees and pushing your hips back.",
+        "Step:3 As you come up from the squat, extend your arms overhead, reaching towards the ceiling.",
+        "Step:4 Return to the starting position by lowering your arms and bending your knees to squat down again.",
+        "Step:5 Repeat for the desired number of repetitions."
+      ],
+      "gifUrl": "https://static.exercisedb.dev/media/QChZi3x.gif",
+      "contentFields": {
+        "name": "Squat kết hợp vươn tay qua đầu",
+        "englishName": "squat to overhead reach",
+        "instructions": [
+          "Đứng hai chân rộng bằng vai, mũi chân hơi xoay ra ngoài.",
+          "Đẩy hông ra sau và gập gối để hạ xuống tư thế squat.",
+          "Đứng lên đồng thời vươn hai tay qua đầu về phía trần.",
+          "Hạ tay, trở lại squat và lặp lại."
+        ],
+        "commonMistakes": [
+          "Để gối đổ vào trong.",
+          "Nhấc gót chân khi hạ squat."
+        ],
+        "quickTip": "Giữ ngực mở và đẩy đều qua toàn bộ bàn chân.",
+        "description": "Squat kết hợp vươn tay qua đầu sử dụng hướng dẫn và GIF minh họa từ ExerciseDB.",
+        "equipment": "Không dụng cụ",
+        "bodyParts": [
+          "upper legs"
+        ],
+        "targetMuscles": [
+          "quads"
+        ],
+        "equipments": [
+          "body weight"
+        ],
+        "sourceInstructions": [
+          "Step:1 Stand with your feet shoulder-width apart and toes slightly turned out.",
+          "Step:2 Lower your body down into a squat position by bending your knees and pushing your hips back.",
+          "Step:3 As you come up from the squat, extend your arms overhead, reaching towards the ceiling.",
+          "Step:4 Return to the starting position by lowering your arms and bending your knees to squat down again.",
+          "Step:5 Repeat for the desired number of repetitions."
+        ],
+        "contentSourceProvider": "exercisedb_v1_oss",
+        "contentSourceExerciseId": "QChZi3x",
+        "contentSourceUrl": "https://oss.exercisedb.dev/api/v1/exercises",
+        "muscleGroup": "Đùi trước",
+        "secondaryMuscles": [
+          "Mông",
+          "Đùi sau",
+          "Cơ trung tâm"
+        ]
+      },
+      "status": "update",
+      "mediaCheck": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/gif",
+        "contentLength": "55394"
+      },
+      "storedMedia": {
+        "downloadUrl": "https://firebasestorage.googleapis.com/v0/b/fittrack-cse441-6c062.firebasestorage.app/o/exercise-templates%2Fsquat%2Fdemo-100d965a301e.webp?alt=media&token=100d965a-301e-4219-8b98-45d01acce739",
+        "storagePath": "exercise-templates/squat/demo-100d965a301e.webp",
+        "contentType": "image/webp",
+        "cacheControl": "public,max-age=31536000,immutable",
+        "width": 180,
+        "height": 180,
+        "frameCount": 12,
+        "size": 23836,
+        "sourceSize": 55394,
+        "contentHash": "100d965a301e22194b9845d01acce7391c0197fbebe6e030b0579949d9a8c1eb"
+      }
+    }
+  ],
+  "invalidMedia": [],
+  "unmatched": [],
+  "ambiguous": []
+}
