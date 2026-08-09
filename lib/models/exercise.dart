@@ -216,3 +216,4 @@ class Exercise {
     tempoDown: json['tempoDown'] as int?,
   );
 }
+
