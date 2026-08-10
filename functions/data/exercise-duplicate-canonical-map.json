@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "policy": {
+    "language": "vi",
+    "duplicateKey": "imageSourceExerciseId",
+    "keepReferencedCanonicalWhenAvailable": true,
+    "hideDuplicatesWithoutDeactivating": true
+  },
+  "groups": {
+    "10Z2DXU": { "canonicalId": "fedb_Leg_Press" },
+    "17lJ1kr": { "canonicalId": "gap-goi-tren-may-nam" },
+    "25GPyDY": { "canonicalId": "cuon-ta-don-dung" },
+    "3eGE2JC": { "canonicalId": "nang-ta-don-truoc-mat" },
+    "3ZflifB": { "canonicalId": "fedb_Triceps_Pushdown" },
+    "4GqRrAk": {
+      "canonicalId": "fedb_Superman",
+      "localizedContent": {
+        "name": "Chống đẩy Superman"
+      }
+    },
+    "6CKUx7o": { "canonicalId": "day-ta-don-ez-nam-skull-crusher" },
+    "ae9UoXQ": { "canonicalId": "cuon-ta-don-ghe-nghieng" },
+    "BJ0Hz5L": { "canonicalId": "cheo-ta-don-hai-tay-cui-nguoi" },
+    "bOOdeyc": { "canonicalId": "nhon-got-ngoi-tren-may" },
+    "C0MA9bC": { "canonicalId": "cheo-ta-don-mot-tay" },
+    "CHpahtl": { "canonicalId": "dap-dui-tren-may-hip-abduction" },
+    "DsgkuIt": { "canonicalId": "nang-ta-don-sang-ngang" },
+    "e1e76I2": { "canonicalId": "nhay-day" },
+    "EIeI8Vf": { "canonicalId": "day-nguc-ta-don-tren-ghe-phang" },
+    "eZyBC3j": { "canonicalId": "cheo-ta-don" },
+    "fUBheHs": { "canonicalId": "fedb_Seated_Cable_Rows" },
+    "gKozT8X": { "canonicalId": "romanian-deadlift-mot-chan-ta-don" },
+    "gvsWLQw": { "canonicalId": "cuon-ta-don-tap-trung" },
+    "hrVQWvE": { "canonicalId": "deadlift-chan-thang-ta-don-2" },
+    "I3tsCnC": { "canonicalId": "nang-chan-treo-xa-hanging-leg-raise" },
+    "I4hDWkc": { "canonicalId": "fedb_Pushups" },
+    "J6Dx1Mu": { "canonicalId": "day-nguc-ta-don-nam-hep" },
+    "j9Q5crt": { "canonicalId": "fedb_Stairmaster" },
+    "Kyd9Rz5": { "canonicalId": "day-vai-ta-don-dung" },
+    "LEprlgG": { "canonicalId": "fedb_Wide-Grip_Lat_Pulldown" },
+    "mu5Guxt": { "canonicalId": "nang-ta-don-gap-nguoi-sau-vai" },
+    "my33uHU": { "canonicalId": "duoi-chan-tren-may-leg-extension" },
+    "ns0SIbU": { "canonicalId": "day-nguc-ta-don-ghe-nghieng-2" },
+    "qKBpF7I": { "canonicalId": "nang-hong-ta-don" },
+    "qXTaZnJ": { "canonicalId": "squat-ta-don-sau-gay" },
+    "RJgzwny": { "canonicalId": "fedb_Mountain_Climbers" },
+    "RRWFUcw": { "canonicalId": "buoc-tan-ta-don" },
+    "SpYC0Kp": { "canonicalId": "fedb_Dumbbell_Bench_Press" },
+    "TFqbd8t": { "canonicalId": "fedb_Crunches" },
+    "u0cNiij": { "canonicalId": "fedb_Butt_Lift_Bridge" },
+    "wQ2c4XD": {
+      "canonicalId": "fedb_Romanian_Deadlift",
+      "localizedContent": {
+        "name": "Deadlift Romania với tạ đòn"
+      }
+    },
+    "WW95auq": { "canonicalId": "gap-bung-bang-cap-cable-crunch" },
+    "x306lCW": { "canonicalId": "nang-ta-don-chu-l-xoay-vai" },
+    "XVDdcoj": { "canonicalId": "xoay-nguoi-nga-russian-twist" },
+    "Xy4jlWA": { "canonicalId": "day-vai-arnold-press" },
+    "YAk5dIw": { "canonicalId": "keo-xa-don-nam-nguoc" },
+    "ykUOVze": { "canonicalId": "fedb_Standing_Calf_Raises" },
+    "yz9nUhF": { "canonicalId": "ep-nguc-ta-don" },
+    "zG0zs85": { "canonicalId": "squat-ta-don-truoc" },
+    "znQUdHY": { "canonicalId": "fedb_Seated_Dumbbell_Press" }
+  }
+}

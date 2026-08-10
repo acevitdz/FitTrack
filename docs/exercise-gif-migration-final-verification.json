@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-08-01T06:11:10.891Z",
+  "project": "fittrack-cse441-6c062",
+  "source": {
+    "provider": "ExerciseDB V1 OSS",
+    "apiUrl": "https://oss.exercisedb.dev/api/v1/exercises",
+    "exerciseCount": 1500
+  },
+  "storage": {
+    "bucket": "fittrack-cse441-6c062.firebasestorage.app",
+    "contentType": "image/webp",
+    "cacheControl": "public,max-age=31536000,immutable",
+    "maximumWidth": 720,
+    "targetMaximumBytes": 3145728
+  },
+  "summary": {
+    "firestoreExerciseCount": 234,
+    "eligiblePublicExerciseCount": 208,
+    "uniqueMatches": 208,
+    "reviewedNearMatches": 158,
+    "contentReplacements": 0,
+    "alreadyCurrent": 208,
+    "matchedForUpdate": 0,
+    "selectedForUpdate": 0,
+    "mediaInvalid": 0,
+    "unmatched": 0,
+    "ambiguous": 0,
+    "committed": true,
+    "verified": 0
+  },
+  "selected": [],
+  "invalidMedia": [],
+  "unmatched": [],
+  "ambiguous": []
+}

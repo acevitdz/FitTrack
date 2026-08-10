@@ -1,0 +1,30 @@
+{
+  "name": "fittrack-functions",
+  "private": true,
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "catalog:check": "node scripts/publish-exercises.js",
+    "catalog:publish": "node scripts/publish-exercises.js --commit",
+    "catalog:review": "node scripts/review-firebase-exercises.js",
+    "catalog:review:update": "node scripts/review-firebase-exercises.js --commit",
+    "catalog:gifs:check": "node scripts/update-exercise-gifs.js",
+    "catalog:gifs:update": "node scripts/update-exercise-gifs.js --commit",
+    "catalog:media:migrate": "node scripts/update-exercise-gifs.js --commit",
+    "catalog:gifs:replace": "node scripts/update-exercise-gifs.js --include-near --replace-unmatched",
+    "catalog:duplicates:check": "node scripts/dedupe-exercises.js",
+    "catalog:duplicates:update": "node scripts/dedupe-exercises.js --commit",
+    "programs:check": "node scripts/publish-program-catalog.js",
+    "programs:publish": "node scripts/publish-program-catalog.js --commit"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.4.0",
+    "firebase-functions": "^6.4.0"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.3"
+  }
+}

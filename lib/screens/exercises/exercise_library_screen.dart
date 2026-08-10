@@ -7,6 +7,9 @@ import '../../state/app_state.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/common_widgets.dart';
 import 'exercise_detail_screen.dart';
+import 'exercise_filter_sheet.dart';
+
+enum _ExerciseSort { name, favoritesFirst }
 
 class ExerciseLibraryScreen extends StatefulWidget {
   const ExerciseLibraryScreen({super.key, required this.state});
@@ -21,6 +24,8 @@ class _ExerciseLibraryScreenState extends State<ExerciseLibraryScreen> {
   Timer? _debounce;
   String _query = '';
   String _muscle = 'Tất cả';
+  ExerciseFilterValue _filters = const ExerciseFilterValue();
+  _ExerciseSort _sort = _ExerciseSort.name;
 
   @override
   void dispose() {
@@ -31,21 +36,81 @@ class _ExerciseLibraryScreenState extends State<ExerciseLibraryScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final libraryExercises = widget.state.templateExercises
+        .where((item) => item.isLibraryVisible)
+        .toList(growable: false);
     final muscles = {
       'Tất cả',
-      ...widget.state.templateExercises.map((item) => item.muscleGroup),
+      ...libraryExercises.map((item) => item.muscleGroup),
     }.toList();
     final normalized = _query.trim().toLowerCase();
-    final exercises = widget.state.templateExercises.where((item) {
-      final matchesQuery =
-          normalized.isEmpty ||
-          item.name.toLowerCase().contains(normalized) ||
-          item.englishName.toLowerCase().contains(normalized);
-      return matchesQuery &&
-          (_muscle == 'Tất cả' || item.muscleGroup == _muscle);
-    }).toList();
+    final exercises =
+        libraryExercises.where((item) {
+          final matchesQuery =
+              normalized.isEmpty ||
+              [
+                item.name,
+                item.englishName,
+                item.muscleGroup,
+                ...item.secondaryMuscles,
+                item.equipment,
+                item.location,
+                item.description,
+                ...item.instructions,
+              ].any((value) => value.toLowerCase().contains(normalized));
+          return matchesQuery &&
+              (_muscle == 'Tất cả' || item.muscleGroup == _muscle) &&
+              (_filters.difficulties.isEmpty ||
+                  _filters.difficulties.contains(item.difficulty)) &&
+              (_filters.equipment.isEmpty ||
+                  _filters.equipment.contains(item.equipment)) &&
+              (!_filters.favoritesOnly ||
+                  widget.state.favoriteExerciseIds.contains(item.id));
+        }).toList()..sort((left, right) {
+          if (_sort == _ExerciseSort.favoritesFirst) {
+            final leftFavorite = widget.state.favoriteExerciseIds.contains(
+              left.id,
+            );
+            final rightFavorite = widget.state.favoriteExerciseIds.contains(
+              right.id,
+            );
+            final favoriteOrder = rightFavorite.toString().compareTo(
+              leftFavorite.toString(),
+            );
+            if (favoriteOrder != 0) return favoriteOrder;
+          }
+          return left.name.toLowerCase().compareTo(right.name.toLowerCase());
+        });
+    final activeFilterCount = _filters.count + (_muscle == 'Tất cả' ? 0 : 1);
     return Scaffold(
-      appBar: AppBar(title: const Text('Thư viện bài tập')),
+      appBar: AppBar(
+        title: const Text('Thư viện bài tập'),
+        actions: [
+          PopupMenuButton<_ExerciseSort>(
+            initialValue: _sort,
+            tooltip: 'Sắp xếp',
+            icon: const Icon(Icons.sort),
+            onSelected: (value) => setState(() => _sort = value),
+            itemBuilder: (_) => const [
+              PopupMenuItem(value: _ExerciseSort.name, child: Text('Tên A–Z')),
+              PopupMenuItem(
+                value: _ExerciseSort.favoritesFirst,
+                child: Text('Yêu thích trước'),
+              ),
+            ],
+          ),
+          Badge(
+            isLabelVisible: activeFilterCount > 0,
+            label: Text('$activeFilterCount'),
+            child: IconButton(
+              tooltip: 'Bộ lọc',
+              onPressed: _openFilters,
+              icon: const Icon(Icons.tune),
+            ),
+          ),
+          const SizedBox(width: 8),
+        ],
+      ),
       body: Column(
         children: [
           Padding(
@@ -82,15 +147,56 @@ class _ExerciseLibraryScreenState extends State<ExerciseLibraryScreen> {
               ],
             ),
           ),
-          const Padding(
+          Padding(
             padding: EdgeInsets.fromLTRB(16, 8, 16, 4),
-            child: Text(
-              'Thư viện chỉ để xem. Bài tập và prescription được cung cấp sẵn theo từng chương trình.',
-              style: TextStyle(color: AppColors.textMuted, fontSize: 12),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    '${exercises.length}/${libraryExercises.length} bài • Thư viện chỉ để xem',
+                    style: const TextStyle(
+                      color: AppColors.textMuted,
+                      fontSize: 12,
+                    ),
+                  ),
+                ),
+                if (activeFilterCount > 0 || normalized.isNotEmpty)
+                  TextButton(
+                    onPressed: _clearFilters,
+                    child: const Text('Xóa lọc'),
+                  ),
+              ],
             ),
           ),
           Expanded(
-            child: exercises.isEmpty
+            child:
+                libraryExercises.isEmpty &&
+                    widget.state.exerciseCatalogError != null
+                ? EmptyState(
+                    icon: Icons.cloud_off_outlined,
+                    title: 'Chưa tải được danh mục Firebase',
+                    message: widget.state.exerciseCatalogError!,
+                    action: FilledButton.icon(
+                      onPressed: widget.state.exerciseCatalogLoading
+                          ? null
+                          : () async {
+                              await widget.state.refreshExerciseCatalog();
+                              if (mounted) setState(() {});
+                            },
+                      icon: widget.state.exerciseCatalogLoading
+                          ? const SizedBox.square(
+                              dimension: 18,
+                              child: CircularProgressIndicator(strokeWidth: 2),
+                            )
+                          : const Icon(Icons.refresh),
+                      label: Text(
+                        widget.state.exerciseCatalogLoading
+                            ? 'Đang tải'
+                            : 'Thử lại',
+                      ),
+                    ),
+                  )
+                : exercises.isEmpty
                 ? const EmptyState(
                     icon: Icons.search_off,
                     title: 'Không tìm thấy bài tập',
@@ -124,6 +230,28 @@ class _ExerciseLibraryScreenState extends State<ExerciseLibraryScreen> {
         ],
       ),
     );
+  }
+
+  Future<void> _openFilters() async {
+    final result = await showExerciseFilterSheet(
+      context,
+      initial: _filters,
+      availableEquipment: widget.state.templateExercises
+          .where((exercise) => exercise.isLibraryVisible)
+          .map((exercise) => exercise.equipment)
+          .toSet(),
+    );
+    if (result != null && mounted) setState(() => _filters = result);
+  }
+
+  void _clearFilters() {
+    _debounce?.cancel();
+    _search.clear();
+    setState(() {
+      _query = '';
+      _muscle = 'Tất cả';
+      _filters = const ExerciseFilterValue();
+    });
   }
 }
 
