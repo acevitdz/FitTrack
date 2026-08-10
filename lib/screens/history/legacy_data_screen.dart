@@ -47,7 +47,7 @@ class LegacyDataScreen extends StatelessWidget {
                   for (final exercise in plan.exercises)
                     ListTile(
                       title: Text(exercise.exerciseName),
-                      subtitle: const Text('Prescription legacy đã lưu'),
+                      subtitle: const Text('Chỉ định tập cũ đã lưu'),
                     ),
                 ],
               ),
@@ -59,7 +59,7 @@ class LegacyDataScreen extends StatelessWidget {
         ),
         const SizedBox(height: 8),
         if (state.completions.isEmpty)
-          const Text('Không có kết quả legacy.')
+          const Text('Không có kết quả cũ.')
         else
           for (final completion in state.completedCompletions)
             Card(
@@ -74,7 +74,7 @@ class LegacyDataScreen extends StatelessWidget {
             ),
         const SizedBox(height: 18),
         const Text(
-          'Số liệu legacy không được trộn với thống kê Active Workout đã xác minh.',
+          'Số liệu cũ không được trộn với thống kê buổi tập mới đã xác minh.',
           style: TextStyle(color: AppColors.textMuted, fontSize: 12),
         ),
       ],

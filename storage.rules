@@ -1,0 +1,54 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return signedIn() && request.auth.uid == userId;
+    }
+
+    function validImage() {
+      return request.resource.size < 5 * 1024 * 1024
+          && request.resource.contentType.matches('image/.*');
+    }
+
+    match /users/{userId}/{allPaths=**} {
+      allow read: if isOwner(userId);
+      allow create, update: if isOwner(userId) && validImage();
+      allow delete: if isOwner(userId);
+    }
+
+    match /exports/{userId}/{requestId} {
+      allow read: if isOwner(userId) &&
+        firestore.exists(
+          /databases/(default)/documents/dataExportRequests/$(requestId)
+        ) &&
+        firestore.get(
+          /databases/(default)/documents/dataExportRequests/$(requestId)
+        ).data.status == 'ready' &&
+        firestore.get(
+          /databases/(default)/documents/dataExportRequests/$(requestId)
+        ).data.expiresAt > request.time;
+      allow create, update, delete: if false;
+    }
+
+    match /exercise-templates/{exerciseId}/{allPaths=**} {
+      allow read: if signedIn() &&
+        firestore.get(
+          /databases/(default)/documents/exercises/$(exerciseId)
+        ).data.isActive == true;
+      allow create, update, delete: if false;
+    }
+
+    match /program-media/{programVersionId}/{allPaths=**} {
+      allow read: if signedIn() &&
+        firestore.get(
+          /databases/(default)/documents/programVersions/$(programVersionId)
+        ).data.status == 'published';
+      allow create, update, delete: if false;
+    }
+  }
+}

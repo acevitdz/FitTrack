@@ -1,0 +1,139 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return signedIn() && request.auth.uid == userId;
+    }
+
+    function published() {
+      return resource.data.status == 'published';
+    }
+
+    function readableProgramVersion() {
+      return resource.data.status in ['published', 'retired', 'recalled'];
+    }
+
+    function publishedExercise() {
+      return resource.data.isActive == true &&
+        resource.data.catalogStatus == 'published';
+    }
+
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId) &&
+        !request.resource.data.keys().hasAny([
+          'role', 'status', 'statusReason', 'statusUpdatedAt',
+          'lockedAt', 'lockedBy'
+        ]);
+      allow update: if isOwner(userId) &&
+        !request.resource.data.diff(resource.data).affectedKeys().hasAny([
+          'role', 'status', 'statusReason', 'statusUpdatedAt',
+          'lockedAt', 'lockedBy'
+        ]);
+      allow delete: if false;
+
+      match /appState/{documentId} {
+        allow read, create, update, delete: if isOwner(userId);
+      }
+
+      match /{domain}/{documentId} {
+        allow read, create, update, delete: if isOwner(userId) &&
+          domain in [
+            'profile',
+            'settings',
+            'training',
+            'schedule',
+            'workoutHistory',
+            'health',
+            'library',
+            'achievements',
+            'sync'
+          ];
+      }
+
+      match /weightActivityDays/{documentId} {
+        allow read: if isOwner(userId);
+        allow create: if isOwner(userId) &&
+          documentId == request.resource.data.dateKey &&
+          request.resource.data.source == 'weight_entry' &&
+          request.resource.data.createdAt == request.time &&
+          request.resource.data.keys().hasOnly([
+            'dateKey', 'source', 'createdAt'
+          ]);
+        allow update, delete: if false;
+      }
+
+      match /workoutActivityDays/{documentId} {
+        allow read: if isOwner(userId);
+        allow create: if isOwner(userId) &&
+          documentId == request.resource.data.dateKey &&
+          request.resource.data.source == 'workout_completion' &&
+          request.resource.data.createdAt == request.time &&
+          request.resource.data.keys().hasOnly([
+            'dateKey', 'source', 'createdAt'
+          ]);
+        allow update, delete: if false;
+      }
+
+      match /exercises/{documentId} {
+        allow read: if isOwner(userId);
+        allow create, update, delete: if false;
+      }
+    }
+
+    match /exercises/{exerciseId} {
+      allow read: if signedIn() && publishedExercise();
+      allow create, update, delete: if false;
+    }
+
+    match /programs/{programId} {
+      allow read: if signedIn() && readableProgramVersion();
+      allow create, update, delete: if false;
+    }
+
+    match /programVersions/{versionId} {
+      allow read: if signedIn() && readableProgramVersion();
+      allow create, update, delete: if false;
+    }
+
+    match /poseRules/{ruleId} {
+      allow read: if signedIn() && published();
+      allow create, update, delete: if false;
+    }
+
+    match /dataExportRequests/{requestId} {
+      allow read: if signedIn() &&
+        resource.data.userId == request.auth.uid;
+      allow create: if signedIn() &&
+        request.resource.data.userId == request.auth.uid &&
+        request.resource.data.status == 'requested' &&
+        request.resource.data.schemaVersion == 1 &&
+        request.resource.data.requestedAt == request.time &&
+        request.resource.data.updatedAt == request.time &&
+        request.resource.data.keys().hasOnly([
+          'userId', 'status', 'schemaVersion', 'requestedAt', 'updatedAt'
+        ]);
+      allow update, delete: if false;
+    }
+
+    match /accountDeletionRequests/{requestId} {
+      allow read: if signedIn() &&
+        resource.data.userId == request.auth.uid;
+      allow create: if signedIn() &&
+        request.resource.data.userId == request.auth.uid &&
+        request.resource.data.status == 'requested' &&
+        request.resource.data.schemaVersion == 1 &&
+        request.resource.data.requestedAt == request.time &&
+        request.resource.data.updatedAt == request.time &&
+        request.resource.data.keys().hasOnly([
+          'userId', 'status', 'schemaVersion', 'requestedAt', 'updatedAt'
+        ]);
+      allow update, delete: if false;
+    }
+  }
+}
