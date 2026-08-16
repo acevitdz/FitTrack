@@ -1,0 +1,6327 @@
+[
+  {
+    "id": 1962,
+    "name": "Step Jack",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1963,
+    "name": "Slow Squat",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1964,
+    "name": "Wide Push-Up",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1965,
+    "name": "Marching High Knees",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1966,
+    "name": "1/2 Kneeling Thoracic Rotation",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1967,
+    "name": "lento avanti seduto",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1968,
+    "name": "Single-arm dumbbell shoulder press",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1970,
+    "name": "Kettlebell sumo high pull",
+    "category": "Back",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 1022,
+    "name": "Single Arm Plank to Row",
+    "category": "Back",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 2447,
+    "name": "Hip Airplane",
+    "category": "Legs",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 2452,
+    "name": "Curl De Muñeca Con Barra",
+    "category": "Arms",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  {
+    "id": 2454,
+    "name": "YTW Raises",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 960,
+    "name": "Kettlebell Swing",
+    "category": "Legs",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 977,
+    "name": "Box squat",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 980,
+    "name": "commando pull-ups",
+    "category": "Back",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 828,
+    "name": "Incline Bench Reverse Fly",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Body-Ups",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 604,
+    "name": "Speed Deadlift",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 821,
+    "name": "Pullup on fingerboard",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 2478,
+    "name": "Glute-Ham Raise",
+    "category": "Legs",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 2480,
+    "name": "Easy Continuous Swim (Freestyle)",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 923,
+    "name": "Lying Dumbbell Row SS Seated Shrug",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 958,
+    "name": "Biceps with TRX",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 959,
+    "name": "TRX Rows",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 927,
+    "name": "Suspended crossess",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 983,
+    "name": "High knees",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 993,
+    "name": "Jump rope: basic jumps",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 996,
+    "name": "Mountain climbers",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 997,
+    "name": "4-count burpees",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 981,
+    "name": "Step-ups",
+    "category": "Legs",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 985,
+    "name": "Push-up rotations",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 990,
+    "name": "Kneeling kickbacks",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 805,
+    "name": "Tricep Pushdown on Cable",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 912,
+    "name": "Straight Bar Cable Curls",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1971,
+    "name": "Mentzer Pulldown",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Axe Hold",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1972,
+    "name": "Single-Arm Lat Pulldown",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 820,
+    "name": "Fingerboard 20 mm edge",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 908,
+    "name": "Zone 2 Running",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 961,
+    "name": "Swimming 50m sprints",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 57,
+    "name": "Bear Walk 2",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 975,
+    "name": "one-handed kettlebell curls",
+    "category": "Arms",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 976,
+    "name": "Medicine ball booklet crunch",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 978,
+    "name": "Knee Raises",
+    "category": "Abs",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 804,
+    "name": "Sloper hanging",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Barbell Ab Rollout",
+    "category": "Abs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 962,
+    "name": "Elliptical",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 909,
+    "name": "Reverse Nordic Curl",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 979,
+    "name": "Leg raises pull up bar",
+    "category": "Abs",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Bent High Pulls",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 2448,
+    "name": "Reverse Clamshell",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 178,
+    "name": "Deadbug",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 292,
+    "name": "Hip Raise, Lying",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 802,
+    "name": "Barbell Lunges Walking",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 984,
+    "name": "Lunges",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 2481,
+    "name": "Kick with Board",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 297,
+    "name": "Hollow Hold",
+    "category": "Abs",
+    "equipment": [
+      "Gym mat"
+    ]
+  },
+  {
+    "id": 1630,
+    "name": "Blaze",
+    "category": "Cardio",
+    "equipment": [
+      "Bench",
+      "Dumbbell",
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 208,
+    "name": "Dumbbells on Scott Machine",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 152,
+    "name": "Chin Up",
+    "category": "Back",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 998,
+    "name": "No push-up burpees",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 988,
+    "name": "Bulgarian split squats left",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 989,
+    "name": "Bulgarian split squats right",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 991,
+    "name": "Split squats left",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 992,
+    "name": "Split squats right",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 999,
+    "name": "Reverse lunges",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1000,
+    "name": "Floor dips",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1001,
+    "name": "High plank",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1002,
+    "name": "Child's pose",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1006,
+    "name": "Chin tuck",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1007,
+    "name": "Head turns",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1010,
+    "name": "Back neck stretch",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 222,
+    "name": "Facepull",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1018,
+    "name": "Head tilts",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 986,
+    "name": "Side split squats left",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 987,
+    "name": "Side split squats right",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 994,
+    "name": "Forward arm circles",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 995,
+    "name": "Backward arm circles",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1004,
+    "name": "Forward shoulder rotation",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1005,
+    "name": "Backward shoulder rotation",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1008,
+    "name": "Left neck stretch",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1009,
+    "name": "Right neck stretch",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1013,
+    "name": "Left levator scapulae stretch",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1014,
+    "name": "Right levator scapulae stretch",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1003,
+    "name": "Kettlebell deadlifts",
+    "category": "Back",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 1012,
+    "name": "Alternating bicep curls",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Cable Woodchoppers",
+    "category": "Abs",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 284,
+    "name": "Hercules Pillars",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 914,
+    "name": "Reverse EZ Bar Cable Curls",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine",
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 1969,
+    "name": "Single-arm cable pushdown",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 910,
+    "name": "Nordic Curl",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 913,
+    "name": "Reverse Preacher Curl (Close Grip)",
+    "category": "Arms",
+    "equipment": [
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 925,
+    "name": "Smith Machine Slight Incline Press",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 132,
+    "name": "Burpees",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 129,
+    "name": "Chest Press",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 161,
+    "name": "Cross-Bench Dumbbell Pullovers",
+    "category": "Chest",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 182,
+    "name": "Deadhang",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 177,
+    "name": "Cycling",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 926,
+    "name": "Machine chest fly",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 301,
+    "name": "Hyperextensions",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 285,
+    "name": "High Knee Jumps",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 915,
+    "name": "Bus Drivers",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 279,
+    "name": "Hand Grip",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 294,
+    "name": "Hip Thrust",
+    "category": "Legs",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  {
+    "id": 289,
+    "name": "High Pull",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 2449,
+    "name": "Clamshell to Reverse Clamshell",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 2482,
+    "name": "Bobbing Exhale Drill",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 423,
+    "name": "Muscle up",
+    "category": "Back",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 1019,
+    "name": "Side plank right",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 495,
+    "name": "Reverse Curl",
+    "category": "Arms",
+    "equipment": [
+      "Barbell",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 505,
+    "name": "Roman Chair Crunch",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 1020,
+    "name": "Pistol squats right",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1021,
+    "name": "Calf raises, right leg",
+    "category": "Calves",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 382,
+    "name": "L Hold",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 323,
+    "name": "Cable Cross-over",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 394,
+    "name": "Long-Pulley (low Row)",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 395,
+    "name": "Long-Pulley, Narrow",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 439,
+    "name": "Overhand Cable Curl",
+    "category": "Abs",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 917,
+    "name": "Straight Bar Cable Front Raise",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine",
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 1634,
+    "name": "Rope Pullover/row",
+    "category": "Back",
+    "equipment": [
+      "Cable machine",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 1015,
+    "name": "Clockwise neck circles",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1016,
+    "name": "Counterclockwise neck circles",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1017,
+    "name": "Neck half circles",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1637,
+    "name": "Single arm row",
+    "category": "Back",
+    "equipment": [
+      "Cable machine",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 1638,
+    "name": "Barbell Clean and press",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 310,
+    "name": "Incline Dumbbell Row",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 916,
+    "name": "Smith Press",
+    "category": "Shoulders",
+    "equipment": [
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 314,
+    "name": "Isometric Wipers",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 320,
+    "name": "Jumping Jacks",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 346,
+    "name": "Landmine press",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 319,
+    "name": "Jogging",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 957,
+    "name": "Quadriped Arm and Leg Raise",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 406,
+    "name": "Lying Rotator Cuff Exercise",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 468,
+    "name": "Prone Scapular Retraction - Arms at Side",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 454,
+    "name": "Pike Push Ups",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 918,
+    "name": "Seated Dumbbell Side Lateral",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 919,
+    "name": "T-Bar row",
+    "category": "Back",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 516,
+    "name": "Front Wood Chop",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1029,
+    "name": "Quadruped thoracic rotation right",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1639,
+    "name": "Dumbbell Bent Over Face Pull",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 2483,
+    "name": "Wall-Hold Rotation",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 675,
+    "name": "Turkish Get-Up",
+    "category": "Abs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 722,
+    "name": "Weighted Step-ups",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1087,
+    "name": "Dumbbell Hang Power Cleans",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1088,
+    "name": "Dumbbell sumo deadlift",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 500,
+    "name": "Reverse Plank",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 527,
+    "name": "Run",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 672,
+    "name": "Trunk Rotation With Cable",
+    "category": "Abs",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 922,
+    "name": "Seated Cable Mid Trap Shrug",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1635,
+    "name": "Modified pulldown",
+    "category": "Back",
+    "equipment": [
+      "Cable machine",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 974,
+    "name": "Curl with kettlebell two hands",
+    "category": "Arms",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 1713,
+    "name": "Doorway Pectoral Stretch",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 539,
+    "name": "Incline Bench Press - MP",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 577,
+    "name": "Side Dumbbell Trunk Flexion",
+    "category": "Abs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 578,
+    "name": "Side-lying External Rotation",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 595,
+    "name": "Skipping - Standard",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 556,
+    "name": "Side Bends on Machine",
+    "category": "Abs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 624,
+    "name": "Stationary Bike",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 655,
+    "name": "Tricep Dumbbell Kickback",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 636,
+    "name": "Superman",
+    "category": "Back",
+    "equipment": [
+      "Gym mat"
+    ]
+  },
+  {
+    "id": 661,
+    "name": "Triceps on Machine",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 623,
+    "name": "Standing Rope Forearm",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 683,
+    "name": "Power Clean",
+    "category": "Chest",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 688,
+    "name": "Upper External Oblique",
+    "category": "Chest",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 716,
+    "name": "Wall Slides",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 687,
+    "name": "Overhead Press",
+    "category": "Chest",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1027,
+    "name": "Elevated prayer stretch",
+    "category": "Back",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 1028,
+    "name": "Quadruped thoracic rotation left",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1080,
+    "name": "Hindu Pushups",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 1081,
+    "name": "Shoulder dislocates",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 1082,
+    "name": "Bent over row to external rotation",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1083,
+    "name": "YWTs",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1086,
+    "name": "Close-grip Press-ups",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1089,
+    "name": "Medicine ball twist",
+    "category": "Abs",
+    "equipment": [
+      "Swiss Ball"
+    ]
+  },
+  {
+    "id": 1090,
+    "name": "Vpushup",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1091,
+    "name": "Plank Shoulder Taps",
+    "category": "Abs",
+    "equipment": [
+      "Gym mat"
+    ]
+  },
+  {
+    "id": 1640,
+    "name": "Dumbbell Front Squat",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1104,
+    "name": "Walking",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1125,
+    "name": "Wide-grip supinated lat pulldown",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1641,
+    "name": "Kettlebell One Legged Deadlift",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell",
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 1642,
+    "name": "Dumbbell Hip Thrust",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 2484,
+    "name": "Side-Kick Breathing (Kickboard)",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 1101,
+    "name": "Horizontal traction isometry",
+    "category": "Back",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "2 Handed Kettlebell Swing",
+    "category": "Abs",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 1648,
+    "name": "Weighted Crunch",
+    "category": "Abs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1011,
+    "name": "Front neck stretch",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1650,
+    "name": "Dumbbell Side Bend",
+    "category": "Abs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1651,
+    "name": "Dumbbell Rear Lunge",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1119,
+    "name": "Remo maquina agarre estrecho",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1653,
+    "name": "Dumbbell Side Squat",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1654,
+    "name": "Machine Lateral Raise",
+    "category": "Shoulders",
+    "equipment": [
+      "Gym mat"
+    ]
+  },
+  {
+    "id": 1120,
+    "name": "Remo maquina agarre estrecho supino",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1204,
+    "name": "Cycling cardio session",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 1208,
+    "name": "Prisoner Squat",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1652,
+    "name": "Dumbbell Romanian Deadlift",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1109,
+    "name": "Cable Concentration Curl",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1127,
+    "name": "Close-grip supinated lat pulldown",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 911,
+    "name": "Incline Skull Crush",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1131,
+    "name": "Cable glute extension",
+    "category": "Legs",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1136,
+    "name": "Neutral-grip chest pulldown",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1137,
+    "name": "High-pulley pullover",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1093,
+    "name": "Rowing Machine",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1094,
+    "name": "Seated Bench Press",
+    "category": "Chest",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Bent Over Rowing Reverse",
+    "category": "Back",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1096,
+    "name": "Abduction while standing",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1138,
+    "name": "Incline bench pulldown",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1098,
+    "name": "Seated rear delt rise",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1099,
+    "name": "Dynamic side hold",
+    "category": "Abs",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 1100,
+    "name": "Wall balls",
+    "category": "Legs",
+    "equipment": [
+      "Swiss Ball"
+    ]
+  },
+  {
+    "id": 1185,
+    "name": "Triceps Pushdown",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1102,
+    "name": "Alternate back lunges",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1103,
+    "name": "walking bridge",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1186,
+    "name": "One Arm Bent Row",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1105,
+    "name": "Seated Knee Tuck",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1194,
+    "name": "Pallof Press",
+    "category": "Abs",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1111,
+    "name": "Push-Ups | Incline",
+    "category": "Chest",
+    "equipment": [
+      "Bench",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 1112,
+    "name": "Push-Ups | Decline",
+    "category": "Chest",
+    "equipment": [
+      "Bench",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 1113,
+    "name": "Push-Ups | Parallettes",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 1114,
+    "name": "Rest (for timed workouts)",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1115,
+    "name": "3D lunge warmup",
+    "category": "Cardio",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1116,
+    "name": "Dumbbell farmer's carry",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1132,
+    "name": "Machine glute extension",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1141,
+    "name": "Arabesque",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1143,
+    "name": "Back extensión",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1192,
+    "name": "Alternating Biceps Curls With Dumbbell",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1193,
+    "name": "Russian Twist",
+    "category": "Abs",
+    "equipment": [
+      "Dumbbell",
+      "Gym mat",
+      "Swiss Ball"
+    ]
+  },
+  {
+    "id": 1195,
+    "name": "Side Slides + Squats",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1196,
+    "name": "Wall Drills",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1198,
+    "name": "Inverted Rows",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1200,
+    "name": "Tibialis raises",
+    "category": "Calves",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1201,
+    "name": "Dragon squat",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1202,
+    "name": "Side Lying Hip Abduction",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1203,
+    "name": "Calf raises, left leg",
+    "category": "Calves",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1205,
+    "name": "Wrist curl, dumbbells",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1207,
+    "name": "Scorpion Kick",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1210,
+    "name": "Skydiver with arms in T-position",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 260,
+    "name": "Full Sit Outs",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1215,
+    "name": "Reverse Snow Angel",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1241,
+    "name": "Exercise Band Dorsiflexion",
+    "category": "Legs",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1242,
+    "name": "Exercise Band Plantarflexion",
+    "category": "Legs",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1218,
+    "name": "knee push-ups",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1219,
+    "name": "Australian pull-ups",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1714,
+    "name": "Shoulder Dumbbell Pendular Exercise",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 2485,
+    "name": "Stroke-and-Roll Drill",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 1234,
+    "name": "Dumbbell Single-leg Hip Thrust",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1715,
+    "name": "Shoulder External Rotation with Dumbbell",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1275,
+    "name": "Plantarflexion Stretch with Band",
+    "category": "Legs",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1223,
+    "name": "Claps over the head",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1224,
+    "name": "Dumbbell drag curls",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 369,
+    "name": "Leg Extension",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1716,
+    "name": "Incline Shoulder Press Up",
+    "category": "Chest",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 1225,
+    "name": "Dumbbell wide bicep curls",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1226,
+    "name": "Dumbbell bicep curl to press",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1209,
+    "name": "Shoulder width three-point push-up",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1227,
+    "name": "Dumbbell rear delt row",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1217,
+    "name": "Finger Pushup",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1228,
+    "name": "Dumbbell close grip bench press",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 599,
+    "name": "Snatch",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1216,
+    "name": "Recruitment Pulls",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1233,
+    "name": "Standing biceps stretch right",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1230,
+    "name": "Triceps stretch left",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1274,
+    "name": "Sitting Calf Stretch (Dorsiflexion)",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Cable External Rotation",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1231,
+    "name": "Triceps stretch right",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1232,
+    "name": "Standing biceps stretch left",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1117,
+    "name": "Seated Cable Row",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1270,
+    "name": "Low Pulley Cable Fly",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1656,
+    "name": "Cable Chest Press - Decline",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1717,
+    "name": "Neck extension",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine",
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 1718,
+    "name": "Remo alto polea alta",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1238,
+    "name": "Frog stand",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1239,
+    "name": "Standing Calf Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1092,
+    "name": "Bag training",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1240,
+    "name": "Standing Soleus Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1243,
+    "name": "Double Leg Calf Raise",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1244,
+    "name": "Yoga exercise: Cow-cat",
+    "category": "Back",
+    "equipment": [
+      "Gym mat"
+    ]
+  },
+  {
+    "id": 1245,
+    "name": "Front Lever",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1246,
+    "name": "TRX roll out",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1248,
+    "name": "Ice cream maker",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1252,
+    "name": "Front lever pull-up",
+    "category": "Abs",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 1214,
+    "name": "Front lever tuck",
+    "category": "Back",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 1259,
+    "name": "TRX Obliques",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 1260,
+    "name": "TRX hammer curl",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1261,
+    "name": "TRX gorilla biceps curl",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1262,
+    "name": "Trx Single Arm Bicep Curl",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1263,
+    "name": "Back bridge",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1266,
+    "name": "TRX Tricep Extension",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1269,
+    "name": "TRX dips",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1273,
+    "name": "Pullover",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1280,
+    "name": "Biceps Close Grip Pull Down",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1282,
+    "name": "Isometria trazioni impugnatura inversa",
+    "category": "Back",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 1283,
+    "name": "Incline Chest-Supported Dumbbell Row",
+    "category": "Back",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1284,
+    "name": "Pseudo Planche Push-up",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1285,
+    "name": "Talons fesses",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1286,
+    "name": "Dynamic Planche",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1287,
+    "name": "Reach ups",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1288,
+    "name": "Dynamic side plank",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1289,
+    "name": "Seated Dumbbell Curls",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1290,
+    "name": "Reverse Grip Barbell Curls",
+    "category": "Arms",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1292,
+    "name": "Reverse-grip pull-ups",
+    "category": "Abs",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 1293,
+    "name": "One armed push-ups",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1662,
+    "name": "Cable Tri Extension - Internal Rotation",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1657,
+    "name": "Preacher Curl - Internally Rotated",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1302,
+    "name": "JM Press",
+    "category": "Arms",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1303,
+    "name": "Helms Row",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1304,
+    "name": "Meadows Row",
+    "category": "Back",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1307,
+    "name": "Front Plank",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1668,
+    "name": "One Arm Overhead Cable Tricep Extension",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 2486,
+    "name": "Recovery Bobbing",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 1666,
+    "name": "Curl  - With Shoulder Elevated",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1294,
+    "name": "Single-leg hamstring curl",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1314,
+    "name": "Jumping Jack HD",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1380,
+    "name": "Band pull-aparts",
+    "category": "Back",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1353,
+    "name": "Dumbbell Hex Press",
+    "category": "Chest",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1388,
+    "name": "Single Leg RDL",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1318,
+    "name": "High Knee Skips HD",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1320,
+    "name": "Bench Dips On Floor HD",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1366,
+    "name": "Dumbbell Split Squat",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1370,
+    "name": "Dumbbell Deadlift",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1324,
+    "name": "Bodyweight lunge HD",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1325,
+    "name": "Lateral Push Off",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1296,
+    "name": "Low-Cable Cross-Over - NB",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1670,
+    "name": "Leg Swings (Front–Back)",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1298,
+    "name": "High-Cable Cross Tricep Extention - NB",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1672,
+    "name": "Seated Hip Abduction",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1378,
+    "name": "Cable Lateral Raises (Single Arm)",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1659,
+    "name": "Lat Pulldown - Cross Body Single Arm",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1333,
+    "name": "Forearm Curls (underhand grip)",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1660,
+    "name": "Cable Chest Press - Incline",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1661,
+    "name": "Cable Triceps Press",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1336,
+    "name": "Triceps Overhead (Dumbbell)",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1338,
+    "name": "Shoulder Raise (Dumbbell)",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1679,
+    "name": "Wall Angels",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 1680,
+    "name": "seated figure four",
+    "category": "Legs",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 1348,
+    "name": "Lower Back Extensions",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1360,
+    "name": "Double Kettlebell Clean and Press",
+    "category": "Arms",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 1361,
+    "name": "Double Kettlebell Front Squat",
+    "category": "Legs",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 1363,
+    "name": "Blackroll",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1373,
+    "name": "box jumps",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1374,
+    "name": "Rotary Torso Machine",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 1376,
+    "name": "Recumbent Bike",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 1377,
+    "name": "Torso Twist",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1381,
+    "name": "Upper Back",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1312,
+    "name": "Bodyweight Squat HD",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1384,
+    "name": "Pullover Machine",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1683,
+    "name": "Zottman curl",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 650,
+    "name": "Thruster",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1387,
+    "name": "Hamstring Kicks",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1390,
+    "name": "Toe Touch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1684,
+    "name": "Dumbbell Thruster",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1686,
+    "name": "Glute Bridge Single-Arm Press",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1687,
+    "name": "Bear crawl pull through",
+    "category": "Abs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1372,
+    "name": "Triceps Dips (Assisted)",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1391,
+    "name": "Elephant Walks",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1392,
+    "name": "Good Morning",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1393,
+    "name": "Single Leg Hamstring Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1394,
+    "name": "Sit & Reach",
+    "category": "Back",
+    "equipment": [
+      "Gym mat"
+    ]
+  },
+  {
+    "id": 1395,
+    "name": "Crossbody Leg Swings",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1396,
+    "name": "Standing Pancake",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1398,
+    "name": "Hamstring Chokes",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1399,
+    "name": "Roll Down",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1400,
+    "name": "Crossbody Hamstring Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1658,
+    "name": "Preacher Curl - Externally Rotated",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1406,
+    "name": "Plank-to-Elbow Extension",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 2487,
+    "name": "Cool-Down Swim",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 1489,
+    "name": "Plank Jacks",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1407,
+    "name": "Cossack squat",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1408,
+    "name": "Wall-sit",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1409,
+    "name": "Dragon-flag",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 1410,
+    "name": "Plank with Alternating Leg Lift",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1411,
+    "name": "Heel Touches",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1412,
+    "name": "bicycle crunches",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1457,
+    "name": "Cable Press Around",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1414,
+    "name": "Hack Squats",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1415,
+    "name": "Dumbbell Crunches",
+    "category": "Abs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1458,
+    "name": "Cross-Body Cable Y-Raise",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1469,
+    "name": "Bent over Cable Flye",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1470,
+    "name": "1-Arm Half-Kneeling Lat Pulldown",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1472,
+    "name": "Cable Shrug-In",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1473,
+    "name": "Reverse Cable Flye",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1481,
+    "name": "Drag Pushdown",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine",
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 1484,
+    "name": "Omni Cable Cross-over",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine",
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 1485,
+    "name": "Rocking Triceps Pushdown",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine",
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 1424,
+    "name": "Biceps Curl Machine",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1425,
+    "name": "Toe Taps",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1426,
+    "name": "Standing Side Crunches",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1486,
+    "name": "Alternating High Cable Row",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1429,
+    "name": "Dumbbell Shoulder Rotations",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1430,
+    "name": "Plate Pinch Hold",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1433,
+    "name": "Reverse Wood Chops",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1434,
+    "name": "Lat Pull DB",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1435,
+    "name": "Scapula Pulls",
+    "category": "Back",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 1436,
+    "name": "Pin Bench Press BB",
+    "category": "Chest",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1437,
+    "name": "Pin Squat",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1438,
+    "name": "Clean",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1439,
+    "name": "Pin OHP",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1440,
+    "name": "Push OHP",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1441,
+    "name": "Incline OHP DB",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1442,
+    "name": "Kreis Press DB",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1443,
+    "name": "Shoulder Raise Side and Front DB",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1445,
+    "name": "Jerk OL",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1446,
+    "name": "Clean and Jerk OL",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1447,
+    "name": "Snatch OL",
+    "category": "Back",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1448,
+    "name": "Seated W Curl",
+    "category": "Arms",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1449,
+    "name": "ClimbMill",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 1450,
+    "name": "Cobra Stretch",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1451,
+    "name": "Torso rotation stretch",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1452,
+    "name": "Knee to Chest Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1455,
+    "name": "Towel Superman",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1461,
+    "name": "No Leg Drive Dumbbell Chest Press",
+    "category": "Chest",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1462,
+    "name": "punches",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1463,
+    "name": "Dumbbell Underhand Dead Row",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1464,
+    "name": "Pause Hack Squats",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1465,
+    "name": "Spider Curl",
+    "category": "Arms",
+    "equipment": [
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 1466,
+    "name": "Calf Raise using Hack Squat Machine",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1467,
+    "name": "Incline Close Grip Barbell Bench Press",
+    "category": "Arms",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1468,
+    "name": "Floor Skull Crusher",
+    "category": "Arms",
+    "equipment": [
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 1471,
+    "name": "Kroc Row",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1474,
+    "name": "W-Raise",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1475,
+    "name": "Black Widow Knee Slides",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 1476,
+    "name": "Butterfly Sit Up",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1477,
+    "name": "Seated Corkscrew",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1478,
+    "name": "Levitation Crunch",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1479,
+    "name": "Sit Up Elbow Thrust",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1480,
+    "name": "Lying Triceps Extensions",
+    "category": "Arms",
+    "equipment": [
+      "Barbell",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1482,
+    "name": "Dumbbell Cheat Curl",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1483,
+    "name": "Bizeps Curls Trifecta",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1487,
+    "name": "Hyper Y W Combo",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1490,
+    "name": "Lying Triceps Kickback",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 1700,
+    "name": "Barbell Romanian Deadlift (RDL)",
+    "category": "Back",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1496,
+    "name": "DB Upper Chest Variation",
+    "category": "Chest",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1497,
+    "name": "DB Underhand bench press",
+    "category": "Chest",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1498,
+    "name": "Elbows Tucked DB Bench Press",
+    "category": "Arms",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1514,
+    "name": "Lateral Walk",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1501,
+    "name": "Alternative DB Gorilla rows",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1502,
+    "name": "DB Cross Body Hammer Curls",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1503,
+    "name": "Dumbbell Frog Press",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1504,
+    "name": "Dumbbell Bradford press",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1529,
+    "name": "Toes to bar",
+    "category": "Abs",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 1508,
+    "name": "High-Incline Smith Machine Press",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 1511,
+    "name": "Kong Curl",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1512,
+    "name": "Drop Curl",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1515,
+    "name": "Leg Press Toe Press",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1516,
+    "name": "Handstand",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 1519,
+    "name": "Overhead Triceps Extension",
+    "category": "Arms",
+    "equipment": [
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 1693,
+    "name": "Incline Static Hold",
+    "category": "Chest",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1521,
+    "name": "Pendular hack",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1694,
+    "name": "Flat Machine Press",
+    "category": "Chest",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 1523,
+    "name": "Sled Push",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 1524,
+    "name": "Battle Ropes",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 1525,
+    "name": "Ball Slams",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 1526,
+    "name": "Ski Machine",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 1527,
+    "name": "Pendulum Squat",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1528,
+    "name": "Glute Drive",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1530,
+    "name": "Lying Dumbbell Curls",
+    "category": "Arms",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1695,
+    "name": "Pull-Ups (Wide Grip)",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1698,
+    "name": "Barbell Row (Overhand)",
+    "category": "Back",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1699,
+    "name": "Barbell Row (Underhand)",
+    "category": "Back",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1536,
+    "name": "Delt Stretch",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1537,
+    "name": "Pull-up Isometric Hold",
+    "category": "Back",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 1701,
+    "name": "One-Arm Heavy Row",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1703,
+    "name": "Patadas traseras",
+    "category": "Arms",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1704,
+    "name": "Tuck L-sit",
+    "category": "Abs",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 1577,
+    "name": "Bretzel stretch",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1545,
+    "name": "Archer Pull Up",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1546,
+    "name": "Larsen Press",
+    "category": "Chest",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1706,
+    "name": "Bulgarian Squat with Dumbbells",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1548,
+    "name": "Stair Master",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1492,
+    "name": "High Row",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1707,
+    "name": "Elevación lateral polea",
+    "category": "Back",
+    "equipment": [
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 1493,
+    "name": "Bayesian Curl",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1509,
+    "name": "Cable Tricep Kickback",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1710,
+    "name": "Butchers Block Stretch",
+    "category": "Shoulders",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 1554,
+    "name": "Clap Push-UP",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1711,
+    "name": "Sleeper Stretch",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1510,
+    "name": "Neutral Grip Lat Pulldown",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1556,
+    "name": "Devil’s Press",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1513,
+    "name": "Overhead Cable Tricep Extension",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1531,
+    "name": "Cable Curls",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1689,
+    "name": "Cable Fly Middle Chest",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1690,
+    "name": "Cable Fly Upper Chest",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1691,
+    "name": "Cable Fly Lower Chest",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1702,
+    "name": "Jalón al pecho con agarre ancho",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1572,
+    "name": "Bird Dog",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1573,
+    "name": "Ab wheel",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1574,
+    "name": "Schwimmen",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 1575,
+    "name": "Standing Dowel Shoulder press",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1576,
+    "name": "Snap Down",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1578,
+    "name": "Hip hinge",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1579,
+    "name": "Bronco",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1580,
+    "name": "Perpendicular Unilateral Landmine Row",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1581,
+    "name": "Trap press",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell",
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1582,
+    "name": "Side-laying interior rotation",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell",
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1583,
+    "name": "Supine press",
+    "category": "Back",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  {
+    "id": 1584,
+    "name": "March or jog in place",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1589,
+    "name": "Leg and hip stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1590,
+    "name": "Arm and neck stretch",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1591,
+    "name": "Deep breathing (standing or seated)",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1592,
+    "name": "Guided or free meditation",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1593,
+    "name": "Smith Machine Split Squat",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1696,
+    "name": "Pull-Ups (Neutral Grip)",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1712,
+    "name": "Horizontal Shoulder Flexion Stretch",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1719,
+    "name": "Jalon caballero unialteral",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1709,
+    "name": "Reverse Fly Standing",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1724,
+    "name": "Standing Adduction (Cable)",
+    "category": "Legs",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1602,
+    "name": "Dumbbell Scaption",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1603,
+    "name": "Leg curl with elastic",
+    "category": "Calves",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1604,
+    "name": "Sliding Lateral Lunge",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1605,
+    "name": "Copenhagen Adduction Exercise",
+    "category": "Legs",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 1606,
+    "name": "Arm Raises (T/Y/I)",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1607,
+    "name": "Typewriter Pull-ups",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1608,
+    "name": "Bodyweight Biceps Curl",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1723,
+    "name": "Glute Kickback (Machine)",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1725,
+    "name": "Seated Row (Machine)",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1612,
+    "name": "kettlebell sumo deadlift",
+    "category": "Legs",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 1613,
+    "name": "rubber band glute kickback",
+    "category": "Legs",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1938,
+    "name": "Cat-Cow",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1615,
+    "name": "Treadmill Cardio",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1616,
+    "name": "Dumbbell donkey kick",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1952,
+    "name": "SMR Glutes (lax ball)",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1618,
+    "name": "Stationary bike cardio",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1620,
+    "name": "Seated Dumbbell Calf Raise",
+    "category": "Calves",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1742,
+    "name": "Back Lever",
+    "category": "Back",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 1732,
+    "name": "Face pulls with yellow/green band",
+    "category": "Back",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1733,
+    "name": "Isometric Squat to Failure",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1734,
+    "name": "Single-Leg Lunge with Kettlebell:",
+    "category": "Legs",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 1735,
+    "name": "Single-leg side glute press",
+    "category": "Legs",
+    "equipment": [
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 1726,
+    "name": "Straight-Arm Pulldown (Cable)",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1738,
+    "name": "Neutral-grip pull-ups or TRX rows",
+    "category": "Arms",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 1744,
+    "name": "Machine Side Lateral Raises",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 1727,
+    "name": "Side Straight-Arm Pulldown (Cable)",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1747,
+    "name": "Smith machine squat",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1743,
+    "name": "Windshield Wipers",
+    "category": "Abs",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 1737,
+    "name": "Assisted chin-ups",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 1739,
+    "name": "Shrimp Squad",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1754,
+    "name": "45° lateral raises",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1741,
+    "name": "L-Sit Pull-ups",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1766,
+    "name": "Plank Reach",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1774,
+    "name": "Chair dips",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1621,
+    "name": "Unilateral Cable row",
+    "category": "Back",
+    "equipment": [
+      "Bench",
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1728,
+    "name": "Shoulder Internal Rotation (Cable)",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1729,
+    "name": "Shoulder External Rotation (Cable)",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1730,
+    "name": "Side Lateral Raise (Cable)",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1731,
+    "name": "Front Raise (Cable)",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1745,
+    "name": "Cable Front Raise with a small bar",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1751,
+    "name": "Cable pull through",
+    "category": "Legs",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1752,
+    "name": "Side lateral raise - Front (Cable)",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1753,
+    "name": "Side lateral raise - Back (Cable)",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1772,
+    "name": "Reverse crunch",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1773,
+    "name": "Legend Incline Bench Press",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 1755,
+    "name": "Shoulder Y-pull cable",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1771,
+    "name": "Wrist curl, cable",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1736,
+    "name": "Single-Leg Deadlift with Dumbbell",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1740,
+    "name": "Single Leg Glute Bridge",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1748,
+    "name": "Machine Hip Abduction",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1775,
+    "name": "Pec deck rear delt fly",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 1777,
+    "name": "Deficit Push ups",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1843,
+    "name": "Butterfly Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1844,
+    "name": "Frog Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1779,
+    "name": "Landmine Rotation",
+    "category": "Abs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1833,
+    "name": "Floor Glider Hamstring Curls",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 1827,
+    "name": "Double-Leg Abdominal Press",
+    "category": "Abs",
+    "equipment": [
+      "Gym mat"
+    ]
+  },
+  {
+    "id": 1776,
+    "name": "Suitcase Carry",
+    "category": "Abs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1778,
+    "name": "Supino inclinado",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 1861,
+    "name": "Side stretch",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1867,
+    "name": "Hip Flexor Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1868,
+    "name": "Lunge with Twist Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1869,
+    "name": "Lying Figure Four Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1872,
+    "name": "Pigeon Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1873,
+    "name": "Quad Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1874,
+    "name": "Runners Lunge Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1875,
+    "name": "Standing IT Band Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1876,
+    "name": "Supported Calf Stretch",
+    "category": "Calves",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1870,
+    "name": "Lying Hamstring Stretch with Band",
+    "category": "Legs",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1795,
+    "name": "unilateral cross body cable pull down",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1832,
+    "name": "Ring Support Hold",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 1807,
+    "name": "Behind the Back Cable Lateral Raise",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1882,
+    "name": "High-Cable Lateral Raise",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1803,
+    "name": "Trap Bar Squat",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1804,
+    "name": "ankle dorsiflexion rocks",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1808,
+    "name": "Parallel Bar Hold",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 1809,
+    "name": "Reverse Hyperextension",
+    "category": "Legs",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 1810,
+    "name": "Sphinx",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1822,
+    "name": "Open Book",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1824,
+    "name": "Dumbell Tate Press",
+    "category": "Arms",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1825,
+    "name": "Chest-Supported Rear Delt Raise",
+    "category": "Shoulders",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1826,
+    "name": "Band pull-apart with external rotation",
+    "category": "Shoulders",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1828,
+    "name": "Abdominal Draw-In",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1829,
+    "name": "Landmine Squat to Press",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1830,
+    "name": "Barbell Step Back Lunge",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1831,
+    "name": "Hammerstrength Decline Chest Press",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 1834,
+    "name": "Trap-3 Raise",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1835,
+    "name": "External Rotation Stretch",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1838,
+    "name": "Banded Shoulder Drills",
+    "category": "Shoulders",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1839,
+    "name": "Solo Hip Flexor Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1840,
+    "name": "Bent-Leg Hamstring Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1841,
+    "name": "Seated Shoulder Extension Stretch",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1846,
+    "name": "Horse Stance (Side Splits)",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1854,
+    "name": "Calves foam roller",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1855,
+    "name": "Hamstring Foam roller",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1856,
+    "name": "Foam Roller Anterior tibialis",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1857,
+    "name": "Foam Roller Iliotibial band",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1858,
+    "name": "Foam Roller quadriceps",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1859,
+    "name": "Foam Roller Gluteus",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1860,
+    "name": "Foam Roller Adductors",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1862,
+    "name": "Hip Circles",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1863,
+    "name": "Hip Crossover",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1864,
+    "name": "Ankle Roll",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1865,
+    "name": "Banded Ankle Mobility",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1877,
+    "name": "Banded Scapular Retraction",
+    "category": "Back",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1879,
+    "name": "Incline DB Y-Raise",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1881,
+    "name": "DB Wrist Extension",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1823,
+    "name": "Clamshell",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1842,
+    "name": "Banded Clamshell",
+    "category": "Legs",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1397,
+    "name": "Standing Pancake Good Morning",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1845,
+    "name": "Seated Pancake Good Morning",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1884,
+    "name": "Shinbox IR Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1885,
+    "name": "YTWL Exercise",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 1886,
+    "name": "Supine Hip Abduction",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1939,
+    "name": "Neck CARs",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 1947,
+    "name": "dumbbell snatch",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1948,
+    "name": "1 Leg Box Squat",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1893,
+    "name": "Overhead Barbell Press",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1949,
+    "name": "Limber 11",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1950,
+    "name": "Foam Roll IT Band",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1953,
+    "name": "Bent-knee Iron Cross",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1956,
+    "name": "Fire Hydrant Circles",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 1901,
+    "name": "Clean and Press",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1902,
+    "name": "Weighted push-ups",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1904,
+    "name": "Pec Deck",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 1906,
+    "name": "Hip Bridge",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1907,
+    "name": "Unilateral Lunges",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1908,
+    "name": "Butterfly Superman",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1909,
+    "name": "Leg Wheel",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1910,
+    "name": "Kneeling Superman",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1911,
+    "name": "Cat Plank",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1912,
+    "name": "Core Rotation",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1913,
+    "name": "Unilateral Hip Thrust",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1914,
+    "name": "Isometria alle parallele",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 1916,
+    "name": "Tuck planche",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1959,
+    "name": "Seated Piriformis Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1925,
+    "name": "Barbell Silverback Shrug",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 723,
+    "name": "Wide-grip Pulldown",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1927,
+    "name": "Inverted Lat Pull Down",
+    "category": "Back",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 1929,
+    "name": "Assisted Pull-Up",
+    "category": "Back",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1900,
+    "name": "Tricep Rope Pushdowns",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1931,
+    "name": "Dumbbell Curl",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1905,
+    "name": "Pullback",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1933,
+    "name": "Abdominal Crunch",
+    "category": "Abs",
+    "equipment": [
+      "Gym mat"
+    ]
+  },
+  {
+    "id": 1915,
+    "name": "Quadruped Hip Abduction",
+    "category": "Calves",
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  {
+    "id": 1935,
+    "name": "Belt Squat",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 20,
+    "name": "Arnold Shoulder Press",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Barbell Lunges Standing",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Barbell Hack Squats",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Barbell Triceps Extension",
+    "category": "Arms",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Barbell Reverse Wrist Curl",
+    "category": "Arms",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  {
+    "id": 801,
+    "name": "Dumbbell Push-Up",
+    "category": "Chest",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1918,
+    "name": "Legend Chest Press",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 1919,
+    "name": "Extreme Pec Stretch",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1920,
+    "name": "Extreme Shoulder Stretch",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1921,
+    "name": "Extreme Lat Stretch",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1924,
+    "name": "3008 Abdominal Crunch",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1922,
+    "name": "Seated Cable chest fly",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1928,
+    "name": "Seated V-Grip Row",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1936,
+    "name": "Cable Rear-Delt Fly (single arm)",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Biceps Curls With Dumbbell",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Bent Over Rowing",
+    "category": "Back",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Bent Over Dumbbell Rows",
+    "category": "Back",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Biceps Curls With SZ-bar",
+    "category": "Arms",
+    "equipment": [
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Bent-over Lateral Raises",
+    "category": "Shoulders",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Benchpress Dumbbells",
+    "category": "Chest",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Biceps Curls With Barbell",
+    "category": "Arms",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1889,
+    "name": "Decline Bench Leg Raise",
+    "category": "Abs",
+    "equipment": [
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Bench Press",
+    "category": "Chest",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Bench Press Narrow Grip",
+    "category": "Arms",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  {
+    "id": 349,
+    "name": "Lateral Rows on Cable, One Armed",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 185,
+    "name": "Decline Bench Press Barbell",
+    "category": "Chest",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  {
+    "id": 186,
+    "name": "Decline Bench Press Dumbbell",
+    "category": "Chest",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Barbell Wrist Curl",
+    "category": "Arms",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Seated Hip Adduction",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 56,
+    "name": "Abdominal Stabilization",
+    "category": "Abs",
+    "equipment": [
+      "Gym mat"
+    ]
+  },
+  {
+    "id": 282,
+    "name": "Handstand Pushup",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 194,
+    "name": "Dips",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 239,
+    "name": "Fly With Dumbbells, Decline Bench",
+    "category": "Chest",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 165,
+    "name": "Ball crunches",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 95,
+    "name": "Biceps Curl With Cable",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 237,
+    "name": "Fly With Cable",
+    "category": "Chest",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 275,
+    "name": "Hammercurls on Cable",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 265,
+    "name": "Glute Bridge",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 158,
+    "name": "Close-grip Lat Pull Down",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 124,
+    "name": "Braced Squat",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 146,
+    "name": "Calf Press Using Leg Press Machine",
+    "category": "Calves",
+    "equipment": []
+  },
+  {
+    "id": 148,
+    "name": "Calf Raises on Hackenschmitt Machine",
+    "category": "Calves",
+    "equipment": []
+  },
+  {
+    "id": 137,
+    "name": "Butterfly Narrow Grip",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 135,
+    "name": "Butterfly",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 172,
+    "name": "Crunches on Machine",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 171,
+    "name": "Incline Crunches",
+    "category": "Abs",
+    "equipment": [
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "Butterfly Reverse",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 167,
+    "name": "Crunches",
+    "category": "Abs",
+    "equipment": [
+      "Gym mat"
+    ]
+  },
+  {
+    "id": 174,
+    "name": "Crunches With Legs Up",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 189,
+    "name": "Deficit Deadlift",
+    "category": "Back",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 235,
+    "name": "Flutter Kicks",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 184,
+    "name": "Deadlifts",
+    "category": "Back",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 193,
+    "name": "Diagonal Shoulder Press",
+    "category": "Shoulders",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 203,
+    "name": "Dumbbell Goblet Squat",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 205,
+    "name": "Dumbbell Lunges Standing",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 206,
+    "name": "Dumbbell Lunges Walking",
+    "category": "Legs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 238,
+    "name": "Fly With Dumbbells",
+    "category": "Chest",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 204,
+    "name": "Dumbbell Incline Curl",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 211,
+    "name": "Dumbbell Triceps Extension",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 197,
+    "name": "Dips Between Two Benches",
+    "category": "Arms",
+    "equipment": [
+      "Bench"
+    ]
+  },
+  {
+    "id": 254,
+    "name": "Front Raises with Plates",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 283,
+    "name": "Hanging Leg Raises",
+    "category": "Abs",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 256,
+    "name": "Front Raises",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 291,
+    "name": "Hindu Squats",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 257,
+    "name": "Front Squats",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 272,
+    "name": "Hammer Curls",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 245,
+    "name": "Skullcrusher Dumbbells",
+    "category": "Arms",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 246,
+    "name": "Skullcrusher SZ-bar",
+    "category": "Arms",
+    "equipment": [
+      "Bench",
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 259,
+    "name": "Front Pull narrow",
+    "category": "Back",
+    "equipment": [
+      "Barbell",
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 258,
+    "name": "Front pull wide",
+    "category": "Back",
+    "equipment": [
+      "Barbell",
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 365,
+    "name": "Leg Curls (laying)",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 354,
+    "name": "Lat Pull Down (Leaning Back)",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 355,
+    "name": "Lat Pull Down (Straight Back)",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 366,
+    "name": "Leg Curls (sitting)",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 348,
+    "name": "Lateral Raises",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 364,
+    "name": "Leg Curl",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 351,
+    "name": "Lateral-to-Front Raises",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 341,
+    "name": "Squats on Multipress",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 308,
+    "name": "Incline Dumbbell Fly",
+    "category": "Chest",
+    "equipment": [
+      "Dumbbell",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 803,
+    "name": "One Arm Triceps Extensions on Cable",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 822,
+    "name": "Cable Rear Delt Fly",
+    "category": "Shoulders",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 331,
+    "name": "Kettlebell Swings",
+    "category": "Legs",
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  {
+    "id": 380,
+    "name": "Leverage Machine Iso Row",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 427,
+    "name": "Negative Crunches",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 386,
+    "name": "Diamond push ups",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 378,
+    "name": "Leg Raises, Standing",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 379,
+    "name": "Leverage Machine Chest Press",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 377,
+    "name": "Leg Raises, Lying",
+    "category": "Abs",
+    "equipment": [
+      "Gym mat"
+    ]
+  },
+  {
+    "id": 376,
+    "name": "Leg Raise",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 397,
+    "name": "Low Box Squat - Wide Stance",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 367,
+    "name": "Leg Curls (standing)",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 375,
+    "name": "Leg Press on Hackenschmidt Machine",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 373,
+    "name": "Leg Presses (narrow)",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 374,
+    "name": "Leg Presses (wide)",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 448,
+    "name": "Pendelay Rows",
+    "category": "Back",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 484,
+    "name": "Rack Deadlift",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 478,
+    "name": "Push Press",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 445,
+    "name": "Pause Bench",
+    "category": "Chest",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  {
+    "id": 487,
+    "name": "Rear Delt Raises",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 456,
+    "name": "Pistol Squat",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 477,
+    "name": "Pull Ups on Machine",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 475,
+    "name": "Pull-ups",
+    "category": "Back",
+    "equipment": [
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 458,
+    "name": "Plank",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 545,
+    "name": "Scissors",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 512,
+    "name": "Rowing seated, narrow grip",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 493,
+    "name": "Reverse Bar Curl",
+    "category": "Arms",
+    "equipment": [
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 490,
+    "name": "Renegade Row",
+    "category": "Back",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 513,
+    "name": "Rowing, T-bar",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 549,
+    "name": "Seated Triceps Press",
+    "category": "Arms",
+    "equipment": [
+      "Bench",
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 508,
+    "name": "Row",
+    "category": "Back",
+    "equipment": [
+      "Barbell",
+      "Dumbbell",
+      "Pull-up bar"
+    ]
+  },
+  {
+    "id": 510,
+    "name": "Rowing, Lying on Bench",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 501,
+    "name": "Ring Dips",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 543,
+    "name": "Shoulder Press, on Machine",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 498,
+    "name": "Reverse Grip Bench Press",
+    "category": "Chest",
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  {
+    "id": 538,
+    "name": "Incline Bench Press - Barbell",
+    "category": "Chest",
+    "equipment": [
+      "Barbell",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 607,
+    "name": "Splinter Sit-ups",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 569,
+    "name": "Shoulder Press, on Multi Press",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 591,
+    "name": "Sit-ups",
+    "category": "Abs",
+    "equipment": []
+  },
+  {
+    "id": 567,
+    "name": "Shoulder Press, Dumbbells",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 566,
+    "name": "Shoulder Press, Barbell",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 584,
+    "name": "Single-arm Preacher Curl",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 590,
+    "name": "Sitting Calf Raises",
+    "category": "Calves",
+    "equipment": []
+  },
+  {
+    "id": 583,
+    "name": "Side to Side Push Ups",
+    "category": "Chest",
+    "equipment": []
+  },
+  {
+    "id": 598,
+    "name": "Smith Machine Close-grip Bench Press",
+    "category": "Arms",
+    "equipment": []
+  },
+  {
+    "id": 576,
+    "name": "Side Crunch",
+    "category": "Abs",
+    "equipment": [
+      "Gym mat"
+    ]
+  },
+  {
+    "id": 571,
+    "name": "Shrugs, Barbells",
+    "category": "Shoulders",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 575,
+    "name": "Shrugs on Multipress",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 572,
+    "name": "Shrugs, Dumbbells",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 570,
+    "name": "Shoulder Shrug",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 580,
+    "name": "Side Plank",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 632,
+    "name": "Sumo Squats",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 616,
+    "name": "Squat Thrust",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 627,
+    "name": "Stiff-legged Deadlifts",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 622,
+    "name": "Standing Calf Raises",
+    "category": "Calves",
+    "equipment": []
+  },
+  {
+    "id": 614,
+    "name": "Squat Jumps",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 615,
+    "name": "Squats",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 711,
+    "name": "Wall Handstand",
+    "category": "Shoulders",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 684,
+    "name": "Underhand Lat Pull Down",
+    "category": "Back",
+    "equipment": []
+  },
+  {
+    "id": 694,
+    "name": "Upright Row w/ Dumbbells",
+    "category": "Shoulders",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 630,
+    "name": "Sumo Deadlift",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 371,
+    "name": "Leg Press",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 465,
+    "name": "Preacher Curls",
+    "category": "Arms",
+    "equipment": [
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 621,
+    "name": "Standing Bicep Curl",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 418,
+    "name": "Military Press mit SZ-Bar",
+    "category": "Shoulders",
+    "equipment": [
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 507,
+    "name": "Romanian Deadlift",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 312,
+    "name": "Incline Plank With Alternate Floor Touch",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 529,
+    "name": "Run - Interval Training",
+    "category": "Cardio",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 562,
+    "name": "Shotgun Row",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 628,
+    "name": "Straight-arm Pull Down (bar Attachment)",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 629,
+    "name": "Straight-arm Pull Down (rope Attachment)",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 660,
+    "name": "Triceps Extensions on Cable With Bar",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 695,
+    "name": "V-Bar Pulldown",
+    "category": "Back",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 702,
+    "name": "Calf raises, one legged",
+    "category": "Calves",
+    "equipment": []
+  },
+  {
+    "id": 693,
+    "name": "Upright Row, SZ-bar",
+    "category": "Shoulders",
+    "equipment": [
+      "SZ-Bar"
+    ]
+  },
+  {
+    "id": 713,
+    "name": "Wall Pushup",
+    "category": "Arms",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 691,
+    "name": "Upright Row, on Multi Press",
+    "category": "Shoulders",
+    "equipment": []
+  },
+  {
+    "id": 1940,
+    "name": "Diaphragmatic Breathing",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 202,
+    "name": "Dumbbell Concentration Curl",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 530,
+    "name": "Run - Treadmill",
+    "category": "Cardio",
+    "equipment": []
+  },
+  {
+    "id": 537,
+    "name": "Incline Bench Press - Dumbbell",
+    "category": "Chest",
+    "equipment": [
+      "Dumbbell",
+      "Incline bench"
+    ]
+  },
+  {
+    "id": 718,
+    "name": "Wall Squat",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1567,
+    "name": "Alternating dumbbell hammer curl",
+    "category": "Arms",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1847,
+    "name": "Straddle L-Sit",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1852,
+    "name": "L-sit",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1853,
+    "name": "L-Sit (Foot Supported)",
+    "category": "Abs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1954,
+    "name": "Roll-overs into V-sits",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 441,
+    "name": "Overhead Squat",
+    "category": "Legs",
+    "equipment": []
+  },
+  {
+    "id": 674,
+    "name": "Rowing with TRX band",
+    "category": "Back",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1960,
+    "name": "Rear-foot-elevated Hip Flexor Stretch",
+    "category": "Legs",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 173,
+    "name": "Crunches With Cable",
+    "category": "Abs",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 659,
+    "name": "Triceps Extensions on Cable",
+    "category": "Arms",
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  {
+    "id": 1084,
+    "name": "Dumbbell Floor Press",
+    "category": "Chest",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1188,
+    "name": "Side bend",
+    "category": "Abs",
+    "equipment": [
+      "Dumbbell"
+    ]
+  },
+  {
+    "id": 1801,
+    "name": "Barbell Full Squat",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 1551,
+    "name": "Push-Up",
+    "category": "Chest",
+    "equipment": [
+      "none (bodyweight exercise)"
+    ]
+  },
+  {
+    "id": 1688,
+    "name": "Kickstand RDL",
+    "category": "Legs",
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Single Leg Extension",
+    "category": "Legs",
+    "equipment": []
+  }
+]

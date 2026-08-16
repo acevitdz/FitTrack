@@ -1,0 +1,468 @@
+<!-- FitTrack — Lộ trình cho Vương Minh Thắng -->
+<title>Lộ trình FitTrack — Minh Thắng</title>
+<style>
+  :root{
+    --bg:#F7FAFF;
+    --surface:#FFFFFF;
+    --surface-alt:#EEF3FC;
+    --border:#DCE4F3;
+    --text:#14213D;
+    --text-muted:#55617A;
+    --accent:#1557B0;
+    --accent-strong:#00408A;
+    --accent-soft:#D8E2FF;
+    --success:#0F8F5A;
+    --warning:#9C6408;
+    --warning-bg:#FBF1DC;
+    --error:#C5393F;
+    --code-bg:#EEF1F9;
+    --code-text:#0A2758;
+    --ring: 0 0 0 2px var(--accent-soft);
+    --font-sans: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: ui-monospace, "Cascadia Code", "SF Mono", Consolas, "Liberation Mono", monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#081B3F;
+      --surface:#0B2559;
+      --surface-alt:#0F2E68;
+      --border:#1F3C72;
+      --text:#EAF0FF;
+      --text-muted:#A9BCE4;
+      --accent:#6FA3FF;
+      --accent-strong:#9BC1FF;
+      --accent-soft:#173262;
+      --success:#3ECF8E;
+      --warning:#F0AE4A;
+      --warning-bg:#2B2308;
+      --error:#FF8686;
+      --code-bg:#0A2050;
+      --code-text:#CFE0FF;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#081B3F; --surface:#0B2559; --surface-alt:#0F2E68; --border:#1F3C72;
+    --text:#EAF0FF; --text-muted:#A9BCE4; --accent:#6FA3FF; --accent-strong:#9BC1FF;
+    --accent-soft:#173262; --success:#3ECF8E; --warning:#F0AE4A; --warning-bg:#2B2308;
+    --error:#FF8686; --code-bg:#0A2050; --code-text:#CFE0FF;
+  }
+  :root[data-theme="light"]{
+    --bg:#F7FAFF; --surface:#FFFFFF; --surface-alt:#EEF3FC; --border:#DCE4F3;
+    --text:#14213D; --text-muted:#55617A; --accent:#1557B0; --accent-strong:#00408A;
+    --accent-soft:#D8E2FF; --success:#0F8F5A; --warning:#9C6408; --warning-bg:#FBF1DC;
+    --error:#C5393F; --code-bg:#EEF1F9; --code-text:#0A2758;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:var(--font-sans);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent);}
+  code, .mono{ font-family:var(--font-mono); }
+  .chip-code{
+    font-family:var(--font-mono); font-size:.82em;
+    background:var(--code-bg); color:var(--code-text);
+    padding:.1em .45em; border-radius:5px; white-space:nowrap;
+  }
+
+  .shell{
+    max-width:1180px; margin:0 auto; padding:28px 20px 90px;
+    display:grid; grid-template-columns:250px minmax(0,1fr); gap:32px;
+  }
+  @media (max-width:920px){
+    .shell{ grid-template-columns:1fr; }
+  }
+
+  /* ---- Header ---- */
+  .masthead{
+    grid-column:1/-1;
+    display:flex; flex-direction:column; gap:10px;
+    padding-bottom:22px; margin-bottom:6px;
+    border-bottom:1px solid var(--border);
+  }
+  .eyebrow{
+    font-size:12.5px; font-weight:700; letter-spacing:.09em; text-transform:uppercase;
+    color:var(--accent);
+  }
+  h1{
+    margin:0; font-size:clamp(26px,3.4vw,36px); font-weight:800; letter-spacing:-.01em;
+    text-wrap:balance;
+  }
+  .sub{ color:var(--text-muted); max-width:66ch; font-size:15.5px; }
+  .meta-row{
+    display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:6px;
+    font-size:13.5px; color:var(--text-muted);
+  }
+  .meta-row b{ color:var(--text); }
+  .progress-wrap{
+    margin-top:10px; display:flex; align-items:center; gap:12px; max-width:420px;
+  }
+  .progress-track{
+    flex:1; height:8px; border-radius:999px; background:var(--surface-alt);
+    border:1px solid var(--border); overflow:hidden;
+  }
+  .progress-fill{
+    height:100%; width:0%; background:linear-gradient(90deg,var(--accent),var(--accent-strong));
+    transition:width .25s ease;
+  }
+  #progress-label{ font-variant-numeric:tabular-nums; font-size:13px; color:var(--text-muted); min-width:64px; text-align:right; }
+
+  /* ---- Side nav ---- */
+  nav.rail{
+    align-self:start; position:sticky; top:20px;
+    display:flex; flex-direction:column; gap:2px;
+    background:var(--surface); border:1px solid var(--border); border-radius:12px;
+    padding:10px;
+  }
+  nav.rail a{
+    display:flex; justify-content:space-between; gap:8px;
+    text-decoration:none; color:var(--text); font-size:13.5px; font-weight:600;
+    padding:8px 10px; border-radius:8px;
+  }
+  nav.rail a:hover{ background:var(--surface-alt); }
+  nav.rail span.count{
+    font-variant-numeric:tabular-nums; color:var(--text-muted); font-weight:600; font-size:12px;
+  }
+  @media (max-width:920px){
+    nav.rail{ position:static; flex-direction:row; overflow-x:auto; }
+    nav.rail a{ flex:0 0 auto; }
+  }
+
+  /* ---- Main column ---- */
+  main{ min-width:0; display:flex; flex-direction:column; gap:36px; }
+  section{ scroll-margin-top:20px; }
+  .phase-head{ display:flex; align-items:baseline; gap:12px; margin-bottom:10px; }
+  .phase-num{
+    font-family:var(--font-mono); font-weight:700; color:var(--accent-strong);
+    font-size:14px; background:var(--accent-soft); padding:3px 9px; border-radius:6px;
+  }
+  h2{ margin:0; font-size:21px; font-weight:800; letter-spacing:-.01em; }
+  h3{ font-size:15.5px; font-weight:700; margin:22px 0 8px; }
+  p{ margin:8px 0; }
+  .lead{ color:var(--text-muted); max-width:70ch; font-size:14.5px; }
+
+  .callout{
+    border:1px solid var(--border); background:var(--surface); border-radius:12px;
+    padding:16px 18px; margin:14px 0;
+  }
+  .callout.warn{ border-color:#e8cf8f; background:var(--warning-bg); }
+  .callout.warn .callout-title{ color:var(--warning); }
+  .callout-title{ font-weight:800; font-size:13px; text-transform:uppercase; letter-spacing:.05em; margin-bottom:6px; }
+
+  /* checklist */
+  ul.tasks{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:2px; }
+  ul.tasks li{
+    display:flex; align-items:flex-start; gap:10px;
+    padding:9px 10px; border-radius:8px;
+  }
+  ul.tasks li:hover{ background:var(--surface-alt); }
+  ul.tasks input[type=checkbox]{
+    appearance:none; -webkit-appearance:none; width:18px; height:18px; flex:0 0 18px;
+    border:1.5px solid var(--border); border-radius:5px; margin-top:2px; cursor:pointer;
+    background:var(--surface); position:relative;
+  }
+  ul.tasks input[type=checkbox]:checked{ background:var(--accent); border-color:var(--accent); }
+  ul.tasks input[type=checkbox]:checked::after{
+    content:""; position:absolute; left:5px; top:1px; width:5px; height:9px;
+    border:solid white; border-width:0 2px 2px 0; transform:rotate(40deg);
+  }
+  ul.tasks input[type=checkbox]:focus-visible{ box-shadow:var(--ring); outline:none; }
+  ul.tasks label{ font-size:14.5px; cursor:pointer; }
+  ul.tasks li.done label{ color:var(--text-muted); text-decoration:line-through; }
+  ul.tasks .task-note{ display:block; color:var(--text-muted); font-size:12.5px; margin-top:2px; }
+
+  /* dependency chain */
+  .chain{ display:flex; flex-wrap:wrap; align-items:stretch; gap:8px; margin:14px 0; }
+  .chain .node{
+    background:var(--surface); border:1px solid var(--border); border-radius:10px;
+    padding:10px 12px; font-size:13px; min-width:150px; flex:1 1 150px;
+  }
+  .chain .node b{ display:block; font-size:13.5px; margin-bottom:2px; }
+  .chain .arrow{ display:flex; align-items:center; color:var(--text-muted); font-size:18px; padding:0 2px; }
+  .chain .node.mine{ border-color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent); }
+  .chain .node.mine b{ color:var(--accent-strong); }
+
+  /* table */
+  .tbl-wrap{ overflow-x:auto; border:1px solid var(--border); border-radius:12px; }
+  table{ border-collapse:collapse; width:100%; font-size:13.5px; min-width:560px; }
+  thead th{
+    text-align:left; font-size:11.5px; text-transform:uppercase; letter-spacing:.04em;
+    color:var(--text-muted); background:var(--surface-alt); padding:9px 12px; border-bottom:1px solid var(--border);
+  }
+  tbody td{ padding:9px 12px; border-bottom:1px solid var(--border); vertical-align:top; }
+  tbody tr:last-child td{ border-bottom:none; }
+  tbody tr:hover{ background:var(--surface-alt); }
+
+  .card{ background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:16px 18px; }
+  .cmd{
+    background:var(--code-bg); color:var(--code-text); font-family:var(--font-mono);
+    font-size:13px; padding:10px 14px; border-radius:8px; overflow-x:auto; white-space:pre;
+  }
+  .badge{
+    display:inline-block; font-size:11px; font-weight:700; letter-spacing:.03em;
+    padding:2px 8px; border-radius:999px; text-transform:uppercase;
+  }
+  .badge.owner{ background:var(--accent-soft); color:var(--accent-strong); }
+  .badge.shared{ background:var(--warning-bg); color:var(--warning); }
+
+  footer{ grid-column:1/-1; margin-top:10px; padding-top:16px; border-top:1px solid var(--border); color:var(--text-muted); font-size:12.5px; }
+</style>
+
+<div class="shell">
+  <header class="masthead">
+    <div class="eyebrow">FitTrack · Lộ trình cá nhân</div>
+    <h1>Việc của Vương Minh Thắng — Thư viện bài tập &amp; Model chương trình</h1>
+    <p class="sub">
+      Bản đọc mã nguồn thực tế ngày 26/07/2026, đối chiếu với ba tài liệu đặc tả trong repo.
+      Trang này chỉ theo phạm vi của bạn theo bảng phân công trong <span class="chip-code">README.md</span>:
+      thư viện bài tập, catalog nội dung, model chương trình, kiểm tra dữ liệu.
+    </p>
+    <div class="meta-row">
+      <span>Repo: <b>FitTrack</b> (Flutter)</span>
+      <span>Nhánh: <b>main</b></span>
+      <span>Đồng đội: <b>Lê Tiến Hải</b> · <b>Võ Việt Anh</b></span>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      <span id="progress-label">0 / 0</span>
+    </div>
+  </header>
+
+  <nav class="rail" id="rail">
+    <a href="#thuc-trang">0. Thực trạng<span class="count" data-count="p0"></span></a>
+    <a href="#phoi-hop">1. Phối hợp trước<span class="count" data-count="p1"></span></a>
+    <a href="#exercise-model">2. Model Exercise<span class="count" data-count="p2"></span></a>
+    <a href="#program-model">3. Model chương trình<span class="count" data-count="p3"></span></a>
+    <a href="#catalog">4. Catalog dữ liệu<span class="count" data-count="p4"></span></a>
+    <a href="#kiem-tra">5. Kiểm tra dữ liệu<span class="count" data-count="p5"></span></a>
+    <a href="#nghiem-thu">6. Nghiệm thu</a>
+  </nav>
+
+  <main>
+
+    <section id="thuc-trang">
+      <div class="phase-head"><span class="phase-num">00</span><h2>Thực trạng: tài liệu đi trước mã nguồn</h2></div>
+      <p class="lead">Điều quan trọng nhất trước khi bạn viết dòng code đầu tiên.</p>
+
+      <div class="callout warn">
+        <div class="callout-title">⚠ README.md mô tả sai hiện trạng</div>
+        <p>
+          <span class="chip-code">README.md</span> và hai file đặc tả (<span class="chip-code">FitTrack_System_Requirements_Specification.md</span>,
+          <span class="chip-code">FitTrack_Dac_ta_chuc_nang_UI.md</span>) viết như thể Firebase, ProgramMatcher, Active Workout,
+          Camera Coach... đã chạy được. Thực tế <b>chưa</b>. Đây là ba tài liệu <i>mục tiêu sản phẩm</i>, không phải mô tả code hiện có.
+        </p>
+        <p>Trạng thái thật của <span class="chip-code">lib/</span>:</p>
+        <ul style="margin:6px 0 0; padding-left:20px; font-size:14px;">
+          <li><span class="chip-code">lib/screens/</span> — 16 màn hình Flutter đã viết, dùng Material 3, tham chiếu tới các model/state <b>chưa tồn tại</b>.</li>
+          <li><span class="chip-code">lib/models/</span>, <span class="chip-code">lib/services/</span>, <span class="chip-code">lib/state/</span>, <span class="chip-code">lib/data/</span> — chỉ có file <span class="chip-code">.gitkeep</span>, trống hoàn toàn.</li>
+          <li><span class="chip-code">lib/app.dart</span> và <span class="chip-code">lib/state/app_state.dart</span> — <b>chưa được tạo</b>, dù mọi màn hình import chúng.</li>
+          <li><span class="chip-code">pubspec.yaml</span> — chỉ có <span class="chip-code">flutter</span> và <span class="chip-code">flutter_lints</span>; chưa có <span class="chip-code">firebase_*</span>, <span class="chip-code">intl</span>, <span class="chip-code">fl_chart</span>, <span class="chip-code">shared_preferences</span>… dù các màn hình đã cần chúng.</li>
+          <li><span class="chip-code">firestore.rules</span>, <span class="chip-code">storage.rules</span> — chưa tồn tại trong repo.</li>
+          <li><span class="chip-code">test/</span> — trống, chưa có test nào.</li>
+        </ul>
+        <p style="margin-top:10px;">
+          Kết luận: hiện <span class="chip-code">flutter analyze</span> chắc chắn báo lỗi hàng loạt vì thiếu import.
+          Việc của bạn (model + catalog) là một trong ba mảnh ghép bắt buộc phải có trước khi app biên dịch được.
+        </p>
+      </div>
+    </section>
+
+    <section id="phoi-hop">
+      <div class="phase-head"><span class="phase-num">01</span><h2>Phối hợp trước khi viết code</h2></div>
+      <p class="lead">Model của bạn là hợp đồng dữ liệu dùng chung cho cả ba người — sửa lại sau khi người khác đã dùng sẽ tốn thời gian gấp đôi.</p>
+
+      <div class="chain">
+        <div class="node mine"><b>Bạn — Minh Thắng</b>models/exercise.dart<br>models/program.dart<br>data/ (catalog)</div>
+        <div class="arrow">→</div>
+        <div class="node"><b>Võ Việt Anh</b>ProgramMatcher, enrollment,<br>Active Workout — đọc model chương trình của bạn</div>
+        <div class="arrow">→</div>
+        <div class="node"><b>Lê Tiến Hải</b>Onboarding, profile, progress —<br>dùng UserTrainingPreferences, Exercise</div>
+      </div>
+      <div class="chain">
+        <div class="node" style="border-color:var(--warning); box-shadow:inset 0 0 0 1px var(--warning);">
+          <b style="color:var(--warning);">Chưa rõ chủ sở hữu</b>
+          <span class="chip-code">lib/state/app_state.dart</span> — cả 16 màn hình phụ thuộc file này nhưng bảng phân công không ghi ai làm.
+          Đây là rủi ro tích hợp lớn nhất của cả nhóm, không riêng bạn.
+        </div>
+      </div>
+
+      <ul class="tasks" data-group="p1">
+        <li><input type="checkbox" id="p1-1"><label for="p1-1">Hỏi nhóm: ai viết <span class="chip-code">lib/state/app_state.dart</span> và <span class="chip-code">lib/app.dart</span>? Nếu chưa ai nhận, đề xuất người phù hợp trước khi 3 người viết chồng chéo lên nhau.<span class="task-note">Không thuộc phạm vi mô tả của bạn, nhưng chặn mọi thứ nếu bỏ trống.</span></label></li>
+        <li><input type="checkbox" id="p1-2"><label for="p1-2">Thống nhất version Dart/Flutter SDK đang cài trên máy cả 3 người khớp với <span class="chip-code">environment.sdk: ^3.12.2</span> trong <span class="chip-code">pubspec.yaml</span>.</label></li>
+        <li><input type="checkbox" id="p1-3"><label for="p1-3">Đề xuất thêm <span class="chip-code">intl</span> vào <span class="chip-code">pubspec.yaml</span> (đã bị import trong <span class="chip-code">program_overview_screen.dart</span> nhưng chưa khai báo dependency) — theo quy ước dự án, không tự thêm package mà không thống nhất trước.</label></li>
+        <li><input type="checkbox" id="p1-4"><label for="p1-4">Xác nhận với Võ Việt Anh: <span class="chip-code">ProgramMatcher</span> (thuật toán ghép) là của bạn ấy, còn <i>cấu trúc dữ liệu</i> nó thao tác (Program, ProgramVersion…) là của bạn — tránh hai người cùng đụng một file.</label></li>
+      </ul>
+    </section>
+
+    <section id="exercise-model">
+      <div class="phase-head"><span class="phase-num">02</span><h2>lib/models/exercise.dart</h2> <span class="badge owner">Của bạn</span></div>
+      <p class="lead">Ba màn hình đã viết sẵn và chờ đúng field này: <span class="chip-code">exercise_library_screen.dart</span>, <span class="chip-code">exercise_detail_screen.dart</span>, <span class="chip-code">exercise_filter_sheet.dart</span>.</p>
+
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Field</th><th>Kiểu gợi ý</th><th>Bằng chứng trong UI đã viết</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">id</td><td class="mono">String</td><td>khóa cho <span class="chip-code">favoriteExerciseIds.contains(id)</span>, dùng lại trong <span class="chip-code">ExercisePrescription.exerciseId</span> của model chương trình</td></tr>
+            <tr><td class="mono">name</td><td class="mono">String</td><td>tên tiếng Việt hiển thị chính + tìm kiếm</td></tr>
+            <tr><td class="mono">englishName</td><td class="mono">String</td><td>hiển thị phụ + tìm kiếm (FR-10.2: tìm theo tên Việt hoặc Anh)</td></tr>
+            <tr><td class="mono">muscleGroup</td><td class="mono">String</td><td>dùng làm chip lọc trong thư viện</td></tr>
+            <tr><td class="mono">difficulty</td><td class="mono">String</td><td>hiển thị + lọc (bộ lọc dùng 3 giá trị cố định: Cơ bản / Trung bình / Nâng cao)</td></tr>
+            <tr><td class="mono">equipment</td><td class="mono">String</td><td>hiển thị trên card + lọc theo <span class="chip-code">availableEquipment</span></td></tr>
+            <tr><td class="mono">description</td><td class="mono">String</td><td>trang chi tiết, chỉ render nếu không rỗng</td></tr>
+            <tr><td class="mono">instructions</td><td class="mono">List&lt;String&gt;</td><td>đánh số từng bước trong "Cách thực hiện"</td></tr>
+            <tr><td class="mono">commonMistakes</td><td class="mono">List&lt;String&gt;</td><td>mục "Lỗi thường gặp", icon cảnh báo</td></tr>
+            <tr><td class="mono">imageUrl</td><td class="mono">String?</td><td>đi qua <span class="chip-code">fitTrackImageProvider()</span> — đã có sẵn trong <span class="chip-code">widgets/common_widgets.dart</span>, chấp nhận URL mạng hoặc chuỗi <span class="chip-code">data:</span> base64; null → hiện icon mặc định</td></tr>
+            <tr><td class="mono">isActive</td><td class="mono">bool</td><td>chưa thấy dùng trong UI hiện có, nhưng <b>bắt buộc theo FR-10.1</b>: người dùng chỉ được thấy bài <span class="chip-code">isActive == true</span> — lọc chỗ này khi bơm dữ liệu vào <span class="chip-code">AppState.templateExercises</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul class="tasks" data-group="p2">
+        <li><input type="checkbox" id="p2-1"><label for="p2-1">Viết class <span class="chip-code">Exercise</span> với các field ở bảng trên, hằng constructor + <span class="chip-code">const</span> nếu hợp lý.</label></li>
+        <li><input type="checkbox" id="p2-2"><label for="p2-2">Thêm <span class="chip-code">Exercise.fromJson</span> / <span class="chip-code">toJson</span> — README ghi rõ sẽ cần đọc từ Firestore (<span class="chip-code">exercises/{exerciseId}</span>) và test cần "round-trip của các model".</label></li>
+        <li><input type="checkbox" id="p2-3"><label for="p2-3">Cân nhắc <span class="chip-code">difficulty</span> là enum thay vì String tự do, để tránh lệch chính tả giữa dữ liệu và 3 chip lọc cố định trong <span class="chip-code">exercise_filter_sheet.dart</span>. Nếu đổi sang enum, báo cho người review UI vì file đó đang so sánh chuỗi.</label></li>
+        <li><input type="checkbox" id="p2-4"><label for="p2-4">Chạy thử <span class="chip-code">flutter analyze</span> chỉ trên 3 file exercise screens sau khi model xong, để xác nhận hết lỗi "undefined class Exercise".</label></li>
+      </ul>
+    </section>
+
+    <section id="program-model">
+      <div class="phase-head"><span class="phase-num">03</span><h2>lib/models/program.dart</h2> <span class="badge owner">Của bạn</span> <span class="badge shared">Dùng chung nhiều màn hình</span></div>
+      <p class="lead">Đây là phần rủi ro cao nhất: <span class="chip-code">WorkoutOccurrence</span> và <span class="chip-code">WorkoutOccurrenceStatus</span> bị 5 màn hình khác nhau import trực tiếp (trang chủ, chương trình, tiến độ, nhắc lịch...). Sai kiểu ở đây làm vỡ cả ứng dụng.</p>
+
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Class</th><th>Field đã bị UI dùng đến</th><th>Ghi chú</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">Program</td><td class="mono">title, description</td><td>cấp cao nhất của catalog</td></tr>
+            <tr><td class="mono">ProgramVersion</td><td class="mono">version, weeks, cadence, allSessions, safetyCopy, sourceRefs</td><td>chỉ bản <span class="chip-code">published</span> mới được phân phối (BR-02, BR-09)</td></tr>
+            <tr><td class="mono">ProgramCadence</td><td class="mono">sessionsPerWeek</td><td>so sánh với lựa chọn người dùng để cảnh báo lệch cadence</td></tr>
+            <tr><td class="mono">ProgramWeek</td><td class="mono">weekNumber, sessions</td><td>được sort theo weekNumber trước khi render</td></tr>
+            <tr><td class="mono">ProgramSession</td><td class="mono">id, title, order, estimatedDurationMinutes, totalSets, blocks</td><td>sort theo order</td></tr>
+            <tr><td class="mono">ProgramBlockType</td><td class="mono">enum: warmUp, main, accessory, conditioning, coolDown</td><td>tên enum phải khớp <b>chính xác</b> — đã bị switch cứng trong <span class="chip-code">program_overview_screen.dart</span></td></tr>
+            <tr><td class="mono">ProgramBlock</td><td class="mono">type, order, prescriptions</td><td>&nbsp;</td></tr>
+            <tr><td class="mono">ExercisePrescription</td><td class="mono">exerciseId, sets, targetLabel, order</td><td><span class="chip-code">exerciseId</span> phải khớp <span class="chip-code">Exercise.id</span> trong catalog của bạn</td></tr>
+            <tr><td class="mono">SourceRef</td><td class="mono">title, publisher, publicationYear (int?)</td><td>khối "Nguồn tham khảo"</td></tr>
+            <tr><td class="mono">ReadinessVariant</td><td class="mono">(chưa render trong UI hiện có, nhưng bắt buộc theo FR-05.4 và onboarding)</td><td>3 mức: ready / reduceToday / recovery, mỗi mức trỏ tới block variant riêng</td></tr>
+            <tr><td class="mono">WorkoutOccurrenceStatus</td><td class="mono">enum: scheduled, inProgress, completed, skipped, postponed, cancelled</td><td>dùng ở home, program overview, history, reminders</td></tr>
+            <tr><td class="mono">WorkoutOccurrence</td><td class="mono">sessionId, status, scheduledDate</td><td>&nbsp;</td></tr>
+            <tr><td class="mono">UserTrainingPreferences</td><td class="mono">goalKey, sessionsPerWeek, experienceKey, equipmentKeys</td><td>khởi tạo bằng named constructor trong <span class="chip-code">onboarding_screen.dart</span> và <span class="chip-code">profile_screen.dart</span></td></tr>
+            <tr><td class="mono">TrainingGoalKey</td><td class="mono">labels (Map), labelFor(key), generalFitness</td><td>lớp tiện ích tĩnh, không phải model instance</td></tr>
+            <tr><td class="mono">ProgramEnrollment</td><td class="mono">(chưa thấy field cụ thể trong UI hiện có)</td><td>bắt buộc theo SRS mục 7: ghim vào <span class="chip-code">ProgramVersion</span> ID cụ thể — hỏi Võ Việt Anh field chính xác trước khi chốt, vì enrollment do người đó thao tác nhiều nhất</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul class="tasks" data-group="p3">
+        <li><input type="checkbox" id="p3-1"><label for="p3-1">Viết toàn bộ 13 class ở bảng trên trong <b>một file</b> <span class="chip-code">lib/models/program.dart</span> (đúng như cấu trúc README mô tả).</label></li>
+        <li><input type="checkbox" id="p3-2"><label for="p3-2">Thêm <span class="chip-code">fromJson</span>/<span class="chip-code">toJson</span> cho mọi class — cần cho Firestore lẫn snapshot completion (BR-03: enrollment và completion phải ghim version/snapshot).</label></li>
+        <li><input type="checkbox" id="p3-3"><label for="p3-3">Chốt field <span class="chip-code">ProgramEnrollment</span> và <span class="chip-code">ReadinessVariant</span> <b>cùng Võ Việt Anh</b> trước khi viết — đây là hai class bạn định nghĩa nhưng người khác vận hành logic.</label></li>
+        <li><input type="checkbox" id="p3-4"><label for="p3-4">Kiểm tra lại toàn bộ enum/tên field so với 3 file đã dùng chúng bằng lệnh bên dưới, sửa cho khớp tuyệt đối thay vì đổi UI.</label></li>
+      </ul>
+      <div class="cmd">grep -rn "WorkoutOccurrenceStatus\.\|ProgramBlockType\.\|TrainingGoalKey\." lib/screens</div>
+    </section>
+
+    <section id="catalog">
+      <div class="phase-head"><span class="phase-num">04</span><h2>lib/data/ — catalog seed</h2> <span class="badge owner">Của bạn</span></div>
+      <p class="lead">Không có dữ liệu mẫu thì hai model trên biên dịch được nhưng thư viện bài tập và màn hình chương trình vẫn trống trơn khi chạy thử.</p>
+
+      <div class="callout">
+        <div class="callout-title">Vì sao cần seed data, không chỉ model</div>
+        <p>README mục 6 mô tả chế độ cục bộ: khi Firebase chưa sẵn sàng, app vẫn phải chạy được để cả nhóm demo UI/luồng nghiệp vụ. Seed data trong <span class="chip-code">lib/data/</span> chính là thứ nuôi chế độ đó — và cũng là dữ liệu bạn cần để tự kiểm thử model của mình mà không phụ thuộc Firebase.</p>
+      </div>
+
+      <ul class="tasks" data-group="p4">
+        <li><input type="checkbox" id="p4-1"><label for="p4-1">Tạo <span class="chip-code">lib/data/exercise_catalog.dart</span>: danh sách <span class="chip-code">List&lt;Exercise&gt;</span> đủ để test bộ lọc — cần ít nhất 2 nhóm cơ khác nhau, 3 mức độ khó, cả hai loại dụng cụ, và ít nhất một bài <span class="chip-code">isActive: false</span> để kiểm chứng bị ẩn.</label></li>
+        <li><input type="checkbox" id="p4-2"><label for="p4-2">Bao gồm bài <span class="chip-code">squat</span> với id khớp đúng <span class="chip-code">squat_pose_v1</span> — đây là ID mà <span class="chip-code">CameraCoachPanel.supportsExercise()</span> của Võ Việt Anh sẽ so khớp cứng (theo SRS FR-08.1). Không tự đổi ID này mà không báo trước.</label></li>
+        <li><input type="checkbox" id="p4-3"><label for="p4-3">Tạo <span class="chip-code">lib/data/program_catalog.dart</span>: ít nhất một <span class="chip-code">ProgramVersion</span> ở trạng thái tương đương <span class="chip-code">published</span>, đủ 2 tuần × 2 buổi, mỗi buổi có warmUp + main + coolDown, và đủ 3 <span class="chip-code">ReadinessVariant</span>.</label></li>
+        <li><input type="checkbox" id="p4-4"><label for="p4-4">Đảm bảo mọi <span class="chip-code">ExercisePrescription.exerciseId</span> trong seed chương trình trỏ tới một <span class="chip-code">Exercise.id</span> có thật trong seed bài tập — đây chính là quy tắc toàn vẹn dữ liệu bạn sẽ viết test ở bước tiếp theo.</label></li>
+      </ul>
+    </section>
+
+    <section id="kiem-tra">
+      <div class="phase-head"><span class="phase-num">05</span><h2>Kiểm tra dữ liệu (test/)</h2> <span class="badge owner">Của bạn</span></div>
+      <p class="lead">README liệt kê "parser HTTP bài tập và round-trip của các model" là phần test đã có — nghĩa là nhóm kỳ vọng các test này tồn tại thật, không chỉ trong tài liệu.</p>
+
+      <ul class="tasks" data-group="p5">
+        <li><input type="checkbox" id="p5-1"><label for="p5-1">Tạo <span class="chip-code">test/models/exercise_test.dart</span>: round-trip <span class="chip-code">toJson → fromJson</span> giữ nguyên toàn bộ field, kể cả list rỗng và <span class="chip-code">imageUrl == null</span>.</label></li>
+        <li><input type="checkbox" id="p5-2"><label for="p5-2">Tạo <span class="chip-code">test/models/program_test.dart</span>: round-trip cho <span class="chip-code">ProgramVersion</span> lồng đủ tầng (week → session → block → prescription).</label></li>
+        <li><input type="checkbox" id="p5-3"><label for="p5-3">Tạo <span class="chip-code">test/data/catalog_integrity_test.dart</span> — test toàn vẹn dữ liệu, không phải test model đơn lẻ:
+          <span class="task-note">1) mọi exerciseId trong prescription tồn tại trong exercise catalog · 2) không id nào trùng lặp trong hai catalog · 3) mọi Exercise hiển thị cho người dùng có isActive == true · 4) mỗi ProgramWeek.weekNumber và ProgramSession.order là duy nhất trong phạm vi cha của nó.</span>
+        </label></li>
+        <li><input type="checkbox" id="p5-4"><label for="p5-4">Chạy bộ ba lệnh nghiệm thu chuẩn của repo trước khi báo hoàn thành với nhóm.</label></li>
+      </ul>
+      <div class="cmd">dart format --output=none --set-exit-if-changed lib test
+flutter analyze
+flutter test</div>
+    </section>
+
+    <section id="nghiem-thu">
+      <div class="phase-head"><span class="phase-num">06</span><h2>Bạn coi là xong khi…</h2></div>
+      <div class="card">
+        <ul style="margin:0; padding-left:20px; font-size:14.5px; display:flex; flex-direction:column; gap:6px;">
+          <li><span class="chip-code">exercise_library_screen.dart</span>, <span class="chip-code">exercise_detail_screen.dart</span>, <span class="chip-code">exercise_filter_sheet.dart</span> hết lỗi <i>undefined class/getter</i> khi phân tích riêng ba file này.</li>
+          <li><span class="chip-code">program_overview_screen.dart</span> hết lỗi tương tự với model chương trình.</li>
+          <li><span class="chip-code">flutter analyze</span> không còn báo lỗi bắt nguồn từ <span class="chip-code">lib/models/</span> hay <span class="chip-code">lib/data/</span> (lỗi từ <span class="chip-code">state/</span>, <span class="chip-code">services/</span> của người khác thì chưa thuộc trách nhiệm của bạn).</li>
+          <li>Test toàn vẹn catalog + round-trip model chạy xanh trong <span class="chip-code">flutter test</span>.</li>
+          <li>Đã đối chiếu field <span class="chip-code">ProgramEnrollment</span> / <span class="chip-code">ReadinessVariant</span> với Võ Việt Anh, không đoán một mình.</li>
+          <li><span class="chip-code">dart format --output=none --set-exit-if-changed lib test</span> sạch.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Soạn từ trạng thái mã nguồn thực tế của nhánh <span class="chip-code">main</span> ngày 26/07/2026 — không phải bản dịch lại của README.
+    Trạng thái ô chọn chỉ lưu cục bộ trên trình duyệt này.
+  </footer>
+</div>
+
+<script>
+(function(){
+  var KEY = 'fittrack-thang-plan-v1';
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e) { state = {}; }
+
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('ul.tasks input[type=checkbox]'));
+
+  function groupOf(box){
+    var list = box.closest('ul.tasks');
+    return list ? list.getAttribute('data-group') : null;
+  }
+
+  function updateCounts(){
+    var groups = {};
+    boxes.forEach(function(b){
+      var g = groupOf(b);
+      if (!g) return;
+      groups[g] = groups[g] || {done:0, total:0};
+      groups[g].total++;
+      if (b.checked) groups[g].done++;
+    });
+    Object.keys(groups).forEach(function(g){
+      var el = document.querySelector('[data-count="' + g + '"]');
+      if (el) el.textContent = groups[g].done + '/' + groups[g].total;
+    });
+    var totalDone = boxes.filter(function(b){ return b.checked; }).length;
+    var total = boxes.length;
+    document.getElementById('progress-fill').style.width = (total ? (totalDone/total*100) : 0) + '%';
+    document.getElementById('progress-label').textContent = totalDone + ' / ' + total;
+  }
+
+  boxes.forEach(function(box){
+    if (state[box.id]) { box.checked = true; }
+    box.closest('li').classList.toggle('done', box.checked);
+    box.addEventListener('change', function(){
+      state[box.id] = box.checked;
+      localStorage.setItem(KEY, JSON.stringify(state));
+      box.closest('li').classList.toggle('done', box.checked);
+      updateCounts();
+    });
+  });
+
+  updateCounts();
+})();
+</script>
