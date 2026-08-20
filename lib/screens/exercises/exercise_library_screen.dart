@@ -204,7 +204,7 @@ class _ExerciseLibraryScreenState extends State<ExerciseLibraryScreen> {
                   )
                 : LayoutBuilder(
                     builder: (context, constraints) {
-                      final columns = constraints.maxWidth >= 800
+                      final columns = constraints.maxWidth >= 400
                           ? 3
                           : constraints.maxWidth >= 520
                           ? 2
